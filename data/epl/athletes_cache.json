@@ -1,0 +1,387 @@
+{
+ "253989": {
+  "id": "253989",
+  "name": "Erling Haaland",
+  "pos": "Forward",
+  "age": 26,
+  "country": "Norway"
+ },
+ "197717": {
+  "id": "197717",
+  "name": "Dominic Calvert-Lewin",
+  "pos": "Forward",
+  "age": 29,
+  "country": "England"
+ },
+ "308524": {
+  "id": "308524",
+  "name": "Nicolas Jackson",
+  "pos": "Forward",
+  "age": 25,
+  "country": "Senegal"
+ },
+ "243386": {
+  "id": "243386",
+  "name": "Harvey Barnes",
+  "pos": "Midfielder",
+  "age": 29,
+  "country": "England"
+ },
+ "301166": {
+  "id": "301166",
+  "name": "Thierno Barry",
+  "pos": "Forward",
+  "age": 24,
+  "country": "France"
+ },
+ "235662": {
+  "id": "235662",
+  "name": "Alexander Isak",
+  "pos": "Forward",
+  "age": 27,
+  "country": "Sweden"
+ },
+ "193010": {
+  "id": "193010",
+  "name": "Oliver McBurnie",
+  "pos": "Forward",
+  "age": 30,
+  "country": "Scotland"
+ },
+ "102368": {
+  "id": "102368",
+  "name": "Evanilson",
+  "pos": "Forward",
+  "age": 27,
+  "country": "Brazil"
+ },
+ "243364": {
+  "id": "243364",
+  "name": "Marcus Tavernier",
+  "pos": "Midfielder",
+  "age": 27,
+  "country": "England"
+ },
+ "265653": {
+  "id": "265653",
+  "name": "Morgan Rogers",
+  "pos": "Midfielder",
+  "age": 24,
+  "country": "England"
+ },
+ "382839": {
+  "id": "382839",
+  "name": "Alysson",
+  "pos": "Forward",
+  "age": 20,
+  "country": "Brazil"
+ },
+ "284490": {
+  "id": "284490",
+  "name": "Keane Lewis-Potter",
+  "pos": "Forward",
+  "age": 25,
+  "country": "England"
+ },
+ "132659": {
+  "id": "132659",
+  "name": "Pascal Gross",
+  "pos": "Midfielder",
+  "age": 35,
+  "country": "Germany"
+ },
+ "203669": {
+  "id": "203669",
+  "name": "Martin Ødegaard",
+  "pos": "Midfielder",
+  "age": 28,
+  "country": "Norway"
+ },
+ "271170": {
+  "id": "271170",
+  "name": "Bryan Mbeumo",
+  "pos": "Forward",
+  "age": 27,
+  "country": "Cameroon"
+ },
+ "231182": {
+  "id": "231182",
+  "name": "Kai Havertz",
+  "pos": "Forward",
+  "age": 27,
+  "country": "Germany"
+ },
+ "124091": {
+  "id": "124091",
+  "name": "Bruno Fernandes",
+  "pos": "Midfielder",
+  "age": 32,
+  "country": "Portugal"
+ },
+ "298008": {
+  "id": "298008",
+  "name": "Rayan Cherki",
+  "pos": "Midfielder",
+  "age": 23,
+  "country": "France"
+ },
+ "241187": {
+  "id": "241187",
+  "name": "Jean-Philippe Mateta",
+  "pos": "Forward",
+  "age": 29,
+  "country": "France"
+ },
+ "284960": {
+  "id": "284960",
+  "name": "João Pedro",
+  "pos": "Forward",
+  "age": 25,
+  "country": "Brazil"
+ },
+ "286967": {
+  "id": "286967",
+  "name": "Jack Rudoni",
+  "pos": "Midfielder",
+  "age": 25,
+  "country": "England"
+ },
+ "310958": {
+  "id": "310958",
+  "name": "Kevin Schade",
+  "pos": "Midfielder",
+  "age": 25,
+  "country": "Germany"
+ },
+ "296395": {
+  "id": "296395",
+  "name": "Cole Palmer",
+  "pos": "Midfielder",
+  "age": 24,
+  "country": "England"
+ },
+ "252389": {
+  "id": "252389",
+  "name": "Kiernan Dewsbury-Hall",
+  "pos": "Midfielder",
+  "age": 28,
+  "country": "England"
+ },
+ "320417": {
+  "id": "320417",
+  "name": "Mohamed Belloumi",
+  "pos": "Forward",
+  "age": 24,
+  "country": "Algeria"
+ },
+ "303748": {
+  "id": "303748",
+  "name": "Florian Wirtz",
+  "pos": "Midfielder",
+  "age": 23,
+  "country": "Germany"
+ },
+ "238262": {
+  "id": "238262",
+  "name": "Declan Rice",
+  "pos": "Midfielder",
+  "age": 27,
+  "country": "England"
+ },
+ "299910": {
+  "id": "299910",
+  "name": "Josko Gvardiol",
+  "pos": "Defender",
+  "age": 24,
+  "country": "Croatia"
+ },
+ "162843": {
+  "id": "162843",
+  "name": "John McGinn",
+  "pos": "Midfielder",
+  "age": 32,
+  "country": "Scotland"
+ },
+ "256115": {
+  "id": "256115",
+  "name": "Pedro Neto",
+  "pos": "Forward",
+  "age": 26,
+  "country": "Portugal"
+ },
+ "328238": {
+  "id": "328238",
+  "name": "Bradley Barcola",
+  "pos": "Forward",
+  "age": 24,
+  "country": "France"
+ },
+ "386992": {
+  "id": "386992",
+  "name": "Johan Manzambi",
+  "pos": "Midfielder",
+  "age": 21,
+  "country": "Switzerland"
+ },
+ "192278": {
+  "id": "192278",
+  "name": "Diego Gómez",
+  "pos": "Midfielder",
+  "age": 23,
+  "country": "Paraguay"
+ },
+ "266599": {
+  "id": "266599",
+  "name": "Mohammed Kudus",
+  "pos": "Midfielder",
+  "age": 26,
+  "country": "Ghana"
+ },
+ "104943": {
+  "id": "104943",
+  "name": "Andy Robertson",
+  "pos": "Defender",
+  "age": 32,
+  "country": "Scotland"
+ },
+ "307657": {
+  "id": "307657",
+  "name": "Jaidon Anthony",
+  "pos": "Forward",
+  "age": 27,
+  "country": "England"
+ },
+ "172836": {
+  "id": "172836",
+  "name": "Jacob Murphy",
+  "pos": "Midfielder",
+  "age": 31,
+  "country": "England"
+ },
+ "243396": {
+  "id": "243396",
+  "name": "Morgan Gibbs-White",
+  "pos": "Midfielder",
+  "age": 26,
+  "country": "England"
+ },
+ "315530": {
+  "id": "315530",
+  "name": "Dango Ouattara",
+  "pos": "Forward",
+  "age": 24,
+  "country": "Burkina Faso"
+ },
+ "219362": {
+  "id": "219362",
+  "name": "Daichi Kamada",
+  "pos": "Midfielder",
+  "age": 30,
+  "country": "Japan"
+ },
+ "20975": {
+  "id": "20975",
+  "name": "Julio Enciso",
+  "pos": "Midfielder",
+  "age": 22,
+  "country": "Paraguay"
+ },
+ "301327": {
+  "id": "301327",
+  "name": "Maxim De Cuyper",
+  "pos": "Defender",
+  "age": 25,
+  "country": "Belgium"
+ },
+ "357719": {
+  "id": "357719",
+  "name": "Rayan",
+  "pos": "Forward",
+  "age": 20,
+  "country": "Brazil"
+ },
+ "257206": {
+  "id": "257206",
+  "name": "Dominik Szoboszlai",
+  "pos": "Midfielder",
+  "age": 26,
+  "country": "Hungary"
+ },
+ "387655": {
+  "id": "387655",
+  "name": "Charalambos Kostoulas",
+  "pos": "Forward",
+  "age": 19,
+  "country": "Greece"
+ },
+ "304242": {
+  "id": "304242",
+  "name": "Yasin Ayari",
+  "pos": "Midfielder",
+  "age": 23,
+  "country": "Sweden"
+ },
+ "307114": {
+  "id": "307114",
+  "name": "Liam Delap",
+  "pos": "Forward",
+  "age": 23,
+  "country": "England"
+ },
+ "240495": {
+  "id": "240495",
+  "name": "Brandon Thomas-Asante",
+  "pos": "Forward",
+  "age": 27,
+  "country": "Ghana"
+ },
+ "409541": {
+  "id": "409541",
+  "name": "Josh King",
+  "pos": "Midfielder",
+  "age": 19,
+  "country": "England"
+ },
+ "194115": {
+  "id": "194115",
+  "name": "Dominic Solanke",
+  "pos": "Forward",
+  "age": 29,
+  "country": "England"
+ },
+ "241077": {
+  "id": "241077",
+  "name": "Ben White",
+  "pos": "Defender",
+  "age": 29,
+  "country": "England"
+ },
+ "290207": {
+  "id": "290207",
+  "name": "Trai Hume",
+  "pos": "Defender",
+  "age": 24,
+  "country": "Northern Ireland"
+ },
+ "194450": {
+  "id": "194450",
+  "name": "James Maddison",
+  "pos": "Midfielder",
+  "age": 30,
+  "country": "England"
+ },
+ "328011": {
+  "id": "328011",
+  "name": "Jack Hinshelwood",
+  "pos": "Midfielder",
+  "age": 21,
+  "country": "England"
+ },
+ "245916": {
+  "id": "245916",
+  "name": "Justin Kluivert",
+  "pos": "Forward",
+  "age": 27,
+  "country": "Netherlands"
+ }
+}

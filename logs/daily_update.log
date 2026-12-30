@@ -9233,3 +9233,2927 @@ Traceback (most recent call last):
   File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
     data["predictions"] = pickle.load(f)
 ModuleNotFoundError: No module named 'pyarrow'
+[05:18:22] ===== 世界杯2026 每日更新 =====
+[05:18:22] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-14 05:18:24,390] ==================================================
+[2026-11-14 05:18:24,390] 获取实时赔率 (The Odds API)...
+[2026-11-14 05:18:24,390] ==================================================
+[2026-11-14 05:18:24,425] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-14 05:18:25,137] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-14 05:18:25,137] 🏆  世界杯2026预测系统 v1.0
+[2026-11-14 05:18:25,137] 🏆  运行时间: 2026-11-14 05:18:25
+[2026-11-14 05:18:25,137] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-14 05:18:25,137] 
+============================================================
+[2026-11-14 05:18:25,137] 步骤 1/6: 数据采集
+[2026-11-14 05:18:25,137] ============================================================
+[2026-11-14 05:18:25,138] 数据缓存已存在
+[2026-11-14 05:18:25,139] 
+============================================================
+[2026-11-14 05:18:25,139] 步骤 2/6: 特征工程
+[2026-11-14 05:18:25,140] ============================================================
+[2026-11-14 05:18:25,141] 特征矩阵已缓存
+[2026-11-14 05:18:25,141] 
+============================================================
+[2026-11-14 05:18:25,141] 步骤 3/6: 模型训练与回测
+[2026-11-14 05:18:25,141] ============================================================
+[2026-11-14 05:18:25,143] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:18:25] main.py 失败
+[2026-11-14 05:18:26,377] ==================================================
+[2026-11-14 05:18:26,378] 多智能体预测系统
+[2026-11-14 05:18:26,378] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:18:26] agents.py 失败
+[05:18:26] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:18:27] apply_finished.py 失败
+[05:18:27] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:21:15] ===== 世界杯2026 每日更新 =====
+[05:21:15] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-15 05:21:17,634] ==================================================
+[2026-11-15 05:21:17,634] 获取实时赔率 (The Odds API)...
+[2026-11-15 05:21:17,634] ==================================================
+[2026-11-15 05:21:17,651] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-15 05:21:18,870] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-15 05:21:18,870] 🏆  世界杯2026预测系统 v1.0
+[2026-11-15 05:21:18,870] 🏆  运行时间: 2026-11-15 05:21:18
+[2026-11-15 05:21:18,870] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-15 05:21:18,870] 
+============================================================
+[2026-11-15 05:21:18,870] 步骤 1/6: 数据采集
+[2026-11-15 05:21:18,870] ============================================================
+[2026-11-15 05:21:18,870] 数据缓存已存在
+[2026-11-15 05:21:18,870] 
+============================================================
+[2026-11-15 05:21:18,870] 步骤 2/6: 特征工程
+[2026-11-15 05:21:18,870] ============================================================
+[2026-11-15 05:21:18,870] 特征矩阵已缓存
+[2026-11-15 05:21:18,870] 
+============================================================
+[2026-11-15 05:21:18,871] 步骤 3/6: 模型训练与回测
+[2026-11-15 05:21:18,871] ============================================================
+[2026-11-15 05:21:18,871] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:21:18] main.py 失败
+[2026-11-15 05:21:19,616] ==================================================
+[2026-11-15 05:21:19,616] 多智能体预测系统
+[2026-11-15 05:21:19,616] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:21:19] agents.py 失败
+[05:21:19] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:21:20] apply_finished.py 失败
+[05:21:20] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:58:28] ===== 世界杯2026 每日更新 =====
+[05:58:28] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-16 05:58:30,434] ==================================================
+[2026-11-16 05:58:30,435] 获取实时赔率 (The Odds API)...
+[2026-11-16 05:58:30,435] ==================================================
+[2026-11-16 05:58:30,483] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-16 05:58:31,451] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-16 05:58:31,451] 🏆  世界杯2026预测系统 v1.0
+[2026-11-16 05:58:31,452] 🏆  运行时间: 2026-11-16 05:58:31
+[2026-11-16 05:58:31,452] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-16 05:58:31,452] 
+============================================================
+[2026-11-16 05:58:31,452] 步骤 1/6: 数据采集
+[2026-11-16 05:58:31,452] ============================================================
+[2026-11-16 05:58:31,452] 数据缓存已存在
+[2026-11-16 05:58:31,454] 
+============================================================
+[2026-11-16 05:58:31,454] 步骤 2/6: 特征工程
+[2026-11-16 05:58:31,454] ============================================================
+[2026-11-16 05:58:31,455] 特征矩阵已缓存
+[2026-11-16 05:58:31,455] 
+============================================================
+[2026-11-16 05:58:31,455] 步骤 3/6: 模型训练与回测
+[2026-11-16 05:58:31,455] ============================================================
+[2026-11-16 05:58:31,457] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:58:31] main.py 失败
+[2026-11-16 05:58:33,170] ==================================================
+[2026-11-16 05:58:33,170] 多智能体预测系统
+[2026-11-16 05:58:33,170] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:58:33] agents.py 失败
+[05:58:33] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:58:35] apply_finished.py 失败
+[05:58:35] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:39:33] ===== 世界杯2026 每日更新 =====
+[06:39:33] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-17 06:39:36,998] ==================================================
+[2026-11-17 06:39:36,998] 获取实时赔率 (The Odds API)...
+[2026-11-17 06:39:36,998] ==================================================
+[2026-11-17 06:39:38,361] 获取到 0 场比赛赔率
+[2026-11-17 06:39:38,408] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-11-17 06:39:39,362] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-17 06:39:39,363] 🏆  世界杯2026预测系统 v1.0
+[2026-11-17 06:39:39,363] 🏆  运行时间: 2026-11-17 06:39:39
+[2026-11-17 06:39:39,363] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-17 06:39:39,363] 
+============================================================
+[2026-11-17 06:39:39,363] 步骤 1/6: 数据采集
+[2026-11-17 06:39:39,363] ============================================================
+[2026-11-17 06:39:39,364] 数据缓存已存在
+[2026-11-17 06:39:39,365] 
+============================================================
+[2026-11-17 06:39:39,365] 步骤 2/6: 特征工程
+[2026-11-17 06:39:39,365] ============================================================
+[2026-11-17 06:39:39,367] 特征矩阵已缓存
+[2026-11-17 06:39:39,367] 
+============================================================
+[2026-11-17 06:39:39,367] 步骤 3/6: 模型训练与回测
+[2026-11-17 06:39:39,367] ============================================================
+[2026-11-17 06:39:39,369] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:39:39] main.py 失败
+[2026-11-17 06:39:40,132] ==================================================
+[2026-11-17 06:39:40,132] 多智能体预测系统
+[2026-11-17 06:39:40,133] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:39:40] agents.py 失败
+[06:39:40] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:39:40] apply_finished.py 失败
+[06:39:40] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:17:43] ===== 世界杯2026 每日更新 =====
+[05:17:43] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-18 05:17:47,438] ==================================================
+[2026-11-18 05:17:47,438] 获取实时赔率 (The Odds API)...
+[2026-11-18 05:17:47,438] ==================================================
+[2026-11-18 05:17:48,653] 获取到 0 场比赛赔率
+[2026-11-18 05:17:48,686] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-11-18 05:17:49,532] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-18 05:17:49,533] 🏆  世界杯2026预测系统 v1.0
+[2026-11-18 05:17:49,533] 🏆  运行时间: 2026-11-18 05:17:49
+[2026-11-18 05:17:49,533] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-18 05:17:49,533] 
+============================================================
+[2026-11-18 05:17:49,533] 步骤 1/6: 数据采集
+[2026-11-18 05:17:49,533] ============================================================
+[2026-11-18 05:17:49,534] 数据缓存已存在
+[2026-11-18 05:17:49,535] 
+============================================================
+[2026-11-18 05:17:49,535] 步骤 2/6: 特征工程
+[2026-11-18 05:17:49,535] ============================================================
+[2026-11-18 05:17:49,535] 特征矩阵已缓存
+[2026-11-18 05:17:49,536] 
+============================================================
+[2026-11-18 05:17:49,536] 步骤 3/6: 模型训练与回测
+[2026-11-18 05:17:49,536] ============================================================
+[2026-11-18 05:17:49,537] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:17:49] main.py 失败
+[2026-11-18 05:17:50,331] ==================================================
+[2026-11-18 05:17:50,331] 多智能体预测系统
+[2026-11-18 05:17:50,332] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:17:50] agents.py 失败
+[05:17:50] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:17:51] apply_finished.py 失败
+[05:17:51] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:55:56] ===== 世界杯2026 每日更新 =====
+[05:55:56] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-19 05:55:58,801] ==================================================
+[2026-11-19 05:55:58,801] 获取实时赔率 (The Odds API)...
+[2026-11-19 05:55:58,801] ==================================================
+[2026-11-19 05:55:58,840] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-19 05:55:59,582] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-19 05:55:59,582] 🏆  世界杯2026预测系统 v1.0
+[2026-11-19 05:55:59,582] 🏆  运行时间: 2026-11-19 05:55:59
+[2026-11-19 05:55:59,582] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-19 05:55:59,582] 
+============================================================
+[2026-11-19 05:55:59,582] 步骤 1/6: 数据采集
+[2026-11-19 05:55:59,582] ============================================================
+[2026-11-19 05:55:59,583] 数据缓存已存在
+[2026-11-19 05:55:59,583] 
+============================================================
+[2026-11-19 05:55:59,584] 步骤 2/6: 特征工程
+[2026-11-19 05:55:59,584] ============================================================
+[2026-11-19 05:55:59,585] 特征矩阵已缓存
+[2026-11-19 05:55:59,585] 
+============================================================
+[2026-11-19 05:55:59,585] 步骤 3/6: 模型训练与回测
+[2026-11-19 05:55:59,585] ============================================================
+[2026-11-19 05:55:59,586] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:55:59] main.py 失败
+[2026-11-19 05:56:00,495] ==================================================
+[2026-11-19 05:56:00,496] 多智能体预测系统
+[2026-11-19 05:56:00,496] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:56:00] agents.py 失败
+[05:56:00] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:56:01] apply_finished.py 失败
+[05:56:01] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:45:22] ===== 世界杯2026 每日更新 =====
+[05:45:22] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-20 05:45:24,693] ==================================================
+[2026-11-20 05:45:24,693] 获取实时赔率 (The Odds API)...
+[2026-11-20 05:45:24,693] ==================================================
+[2026-11-20 05:45:24,729] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-20 05:45:25,532] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-20 05:45:25,532] 🏆  世界杯2026预测系统 v1.0
+[2026-11-20 05:45:25,532] 🏆  运行时间: 2026-11-20 05:45:25
+[2026-11-20 05:45:25,532] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-20 05:45:25,533] 
+============================================================
+[2026-11-20 05:45:25,533] 步骤 1/6: 数据采集
+[2026-11-20 05:45:25,533] ============================================================
+[2026-11-20 05:45:25,533] 数据缓存已存在
+[2026-11-20 05:45:25,533] 
+============================================================
+[2026-11-20 05:45:25,533] 步骤 2/6: 特征工程
+[2026-11-20 05:45:25,533] ============================================================
+[2026-11-20 05:45:25,536] 特征矩阵已缓存
+[2026-11-20 05:45:25,537] 
+============================================================
+[2026-11-20 05:45:25,537] 步骤 3/6: 模型训练与回测
+[2026-11-20 05:45:25,537] ============================================================
+[2026-11-20 05:45:25,538] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:45:25] main.py 失败
+[2026-11-20 05:45:27,742] ==================================================
+[2026-11-20 05:45:27,743] 多智能体预测系统
+[2026-11-20 05:45:27,743] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:45:27] agents.py 失败
+[05:45:27] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:45:29] apply_finished.py 失败
+[05:45:29] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:51:04] ===== 世界杯2026 每日更新 =====
+[05:51:04] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-21 05:51:09,020] ==================================================
+[2026-11-21 05:51:09,021] 获取实时赔率 (The Odds API)...
+[2026-11-21 05:51:09,021] ==================================================
+[2026-11-21 05:51:09,959] 获取到 0 场比赛赔率
+[2026-11-21 05:51:10,002] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-11-21 05:51:11,110] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-21 05:51:11,151] 🏆  世界杯2026预测系统 v1.0
+[2026-11-21 05:51:11,151] 🏆  运行时间: 2026-11-21 05:51:11
+[2026-11-21 05:51:11,151] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-21 05:51:11,151] 
+============================================================
+[2026-11-21 05:51:11,151] 步骤 1/6: 数据采集
+[2026-11-21 05:51:11,151] ============================================================
+[2026-11-21 05:51:11,152] 数据缓存已存在
+[2026-11-21 05:51:11,152] 
+============================================================
+[2026-11-21 05:51:11,152] 步骤 2/6: 特征工程
+[2026-11-21 05:51:11,152] ============================================================
+[2026-11-21 05:51:11,154] 特征矩阵已缓存
+[2026-11-21 05:51:11,154] 
+============================================================
+[2026-11-21 05:51:11,154] 步骤 3/6: 模型训练与回测
+[2026-11-21 05:51:11,154] ============================================================
+[2026-11-21 05:51:11,154] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:51:11] main.py 失败
+[2026-11-21 05:51:11,939] ==================================================
+[2026-11-21 05:51:11,939] 多智能体预测系统
+[2026-11-21 05:51:11,939] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:51:12] agents.py 失败
+[05:51:12] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:51:12] apply_finished.py 失败
+[05:51:12] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:46:35] ===== 世界杯2026 每日更新 =====
+[05:46:35] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-22 05:46:37,445] ==================================================
+[2026-11-22 05:46:37,446] 获取实时赔率 (The Odds API)...
+[2026-11-22 05:46:37,446] ==================================================
+[2026-11-22 05:46:37,489] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-22 05:46:38,237] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-22 05:46:38,237] 🏆  世界杯2026预测系统 v1.0
+[2026-11-22 05:46:38,238] 🏆  运行时间: 2026-11-22 05:46:38
+[2026-11-22 05:46:38,238] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-22 05:46:38,238] 
+============================================================
+[2026-11-22 05:46:38,238] 步骤 1/6: 数据采集
+[2026-11-22 05:46:38,238] ============================================================
+[2026-11-22 05:46:38,238] 数据缓存已存在
+[2026-11-22 05:46:38,280] 
+============================================================
+[2026-11-22 05:46:38,280] 步骤 2/6: 特征工程
+[2026-11-22 05:46:38,280] ============================================================
+[2026-11-22 05:46:38,282] 特征矩阵已缓存
+[2026-11-22 05:46:38,282] 
+============================================================
+[2026-11-22 05:46:38,282] 步骤 3/6: 模型训练与回测
+[2026-11-22 05:46:38,282] ============================================================
+[2026-11-22 05:46:38,283] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:46:38] main.py 失败
+[2026-11-22 05:46:40,039] ==================================================
+[2026-11-22 05:46:40,039] 多智能体预测系统
+[2026-11-22 05:46:40,039] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:46:40] agents.py 失败
+[05:46:40] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:46:41] apply_finished.py 失败
+[05:46:41] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:17:41] ===== 世界杯2026 每日更新 =====
+[06:17:41] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-23 06:17:46,860] ==================================================
+[2026-11-23 06:17:46,860] 获取实时赔率 (The Odds API)...
+[2026-11-23 06:17:46,860] ==================================================
+[2026-11-23 06:17:48,136] 获取到 0 场比赛赔率
+[2026-11-23 06:17:48,140] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-11-23 06:17:49,026] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-23 06:17:49,026] 🏆  世界杯2026预测系统 v1.0
+[2026-11-23 06:17:49,027] 🏆  运行时间: 2026-11-23 06:17:49
+[2026-11-23 06:17:49,027] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-23 06:17:49,027] 
+============================================================
+[2026-11-23 06:17:49,027] 步骤 1/6: 数据采集
+[2026-11-23 06:17:49,028] ============================================================
+[2026-11-23 06:17:49,028] 数据缓存已存在
+[2026-11-23 06:17:49,029] 
+============================================================
+[2026-11-23 06:17:49,029] 步骤 2/6: 特征工程
+[2026-11-23 06:17:49,029] ============================================================
+[2026-11-23 06:17:49,029] 特征矩阵已缓存
+[2026-11-23 06:17:49,029] 
+============================================================
+[2026-11-23 06:17:49,029] 步骤 3/6: 模型训练与回测
+[2026-11-23 06:17:49,029] ============================================================
+[2026-11-23 06:17:49,031] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:17:49] main.py 失败
+[2026-11-23 06:17:50,317] ==================================================
+[2026-11-23 06:17:50,317] 多智能体预测系统
+[2026-11-23 06:17:50,317] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:17:50] agents.py 失败
+[06:17:50] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:17:51] apply_finished.py 失败
+[06:17:51] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:41:20] ===== 世界杯2026 每日更新 =====
+[05:41:20] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-24 05:41:22,381] ==================================================
+[2026-11-24 05:41:22,381] 获取实时赔率 (The Odds API)...
+[2026-11-24 05:41:22,381] ==================================================
+[2026-11-24 05:41:22,398] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-24 05:41:23,145] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-24 05:41:23,145] 🏆  世界杯2026预测系统 v1.0
+[2026-11-24 05:41:23,145] 🏆  运行时间: 2026-11-24 05:41:23
+[2026-11-24 05:41:23,145] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-24 05:41:23,146] 
+============================================================
+[2026-11-24 05:41:23,146] 步骤 1/6: 数据采集
+[2026-11-24 05:41:23,146] ============================================================
+[2026-11-24 05:41:23,147] 数据缓存已存在
+[2026-11-24 05:41:23,148] 
+============================================================
+[2026-11-24 05:41:23,148] 步骤 2/6: 特征工程
+[2026-11-24 05:41:23,148] ============================================================
+[2026-11-24 05:41:23,151] 特征矩阵已缓存
+[2026-11-24 05:41:23,152] 
+============================================================
+[2026-11-24 05:41:23,152] 步骤 3/6: 模型训练与回测
+[2026-11-24 05:41:23,152] ============================================================
+[2026-11-24 05:41:23,155] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:41:23] main.py 失败
+[2026-11-24 05:41:24,997] ==================================================
+[2026-11-24 05:41:24,997] 多智能体预测系统
+[2026-11-24 05:41:24,997] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:41:25] agents.py 失败
+[05:41:25] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:41:26] apply_finished.py 失败
+[05:41:26] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:39:28] ===== 世界杯2026 每日更新 =====
+[05:39:28] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-25 05:39:33,084] ==================================================
+[2026-11-25 05:39:33,085] 获取实时赔率 (The Odds API)...
+[2026-11-25 05:39:33,085] ==================================================
+[2026-11-25 05:39:33,113] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-25 05:39:33,960] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-25 05:39:33,960] 🏆  世界杯2026预测系统 v1.0
+[2026-11-25 05:39:33,960] 🏆  运行时间: 2026-11-25 05:39:33
+[2026-11-25 05:39:33,961] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-25 05:39:33,961] 
+============================================================
+[2026-11-25 05:39:33,961] 步骤 1/6: 数据采集
+[2026-11-25 05:39:33,961] ============================================================
+[2026-11-25 05:39:33,962] 数据缓存已存在
+[2026-11-25 05:39:33,963] 
+============================================================
+[2026-11-25 05:39:33,963] 步骤 2/6: 特征工程
+[2026-11-25 05:39:33,963] ============================================================
+[2026-11-25 05:39:33,965] 特征矩阵已缓存
+[2026-11-25 05:39:33,965] 
+============================================================
+[2026-11-25 05:39:33,965] 步骤 3/6: 模型训练与回测
+[2026-11-25 05:39:33,965] ============================================================
+[2026-11-25 05:39:33,966] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:39:34] main.py 失败
+[2026-11-25 05:39:34,710] ==================================================
+[2026-11-25 05:39:34,710] 多智能体预测系统
+[2026-11-25 05:39:34,710] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:39:34] agents.py 失败
+[05:39:34] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:39:35] apply_finished.py 失败
+[05:39:35] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:03:36] ===== 世界杯2026 每日更新 =====
+[06:03:36] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-26 06:03:39,014] ==================================================
+[2026-11-26 06:03:39,014] 获取实时赔率 (The Odds API)...
+[2026-11-26 06:03:39,014] ==================================================
+[2026-11-26 06:03:39,031] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-26 06:03:39,658] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-26 06:03:39,658] 🏆  世界杯2026预测系统 v1.0
+[2026-11-26 06:03:39,658] 🏆  运行时间: 2026-11-26 06:03:39
+[2026-11-26 06:03:39,658] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-26 06:03:39,658] 
+============================================================
+[2026-11-26 06:03:39,658] 步骤 1/6: 数据采集
+[2026-11-26 06:03:39,658] ============================================================
+[2026-11-26 06:03:39,659] 数据缓存已存在
+[2026-11-26 06:03:39,660] 
+============================================================
+[2026-11-26 06:03:39,660] 步骤 2/6: 特征工程
+[2026-11-26 06:03:39,660] ============================================================
+[2026-11-26 06:03:39,662] 特征矩阵已缓存
+[2026-11-26 06:03:39,662] 
+============================================================
+[2026-11-26 06:03:39,662] 步骤 3/6: 模型训练与回测
+[2026-11-26 06:03:39,662] ============================================================
+[2026-11-26 06:03:39,663] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:03:39] main.py 失败
+[2026-11-26 06:03:40,970] ==================================================
+[2026-11-26 06:03:40,970] 多智能体预测系统
+[2026-11-26 06:03:40,970] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:03:41] agents.py 失败
+[06:03:41] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:03:41] apply_finished.py 失败
+[06:03:41] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:57:57] ===== 世界杯2026 每日更新 =====
+[06:57:57] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-27 06:58:00,822] ==================================================
+[2026-11-27 06:58:00,822] 获取实时赔率 (The Odds API)...
+[2026-11-27 06:58:00,822] ==================================================
+[2026-11-27 06:58:02,095] 获取到 0 场比赛赔率
+[2026-11-27 06:58:02,098] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-11-27 06:58:02,723] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-27 06:58:02,723] 🏆  世界杯2026预测系统 v1.0
+[2026-11-27 06:58:02,723] 🏆  运行时间: 2026-11-27 06:58:02
+[2026-11-27 06:58:02,723] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-27 06:58:02,723] 
+============================================================
+[2026-11-27 06:58:02,723] 步骤 1/6: 数据采集
+[2026-11-27 06:58:02,723] ============================================================
+[2026-11-27 06:58:02,724] 数据缓存已存在
+[2026-11-27 06:58:02,724] 
+============================================================
+[2026-11-27 06:58:02,724] 步骤 2/6: 特征工程
+[2026-11-27 06:58:02,724] ============================================================
+[2026-11-27 06:58:02,724] 特征矩阵已缓存
+[2026-11-27 06:58:02,724] 
+============================================================
+[2026-11-27 06:58:02,724] 步骤 3/6: 模型训练与回测
+[2026-11-27 06:58:02,725] ============================================================
+[2026-11-27 06:58:02,725] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:58:02] main.py 失败
+[2026-11-27 06:58:03,347] ==================================================
+[2026-11-27 06:58:03,347] 多智能体预测系统
+[2026-11-27 06:58:03,347] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:58:03] agents.py 失败
+[06:58:03] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:58:04] apply_finished.py 失败
+[06:58:04] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:33:24] ===== 世界杯2026 每日更新 =====
+[05:33:24] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-28 05:33:27,693] ==================================================
+[2026-11-28 05:33:27,693] 获取实时赔率 (The Odds API)...
+[2026-11-28 05:33:27,693] ==================================================
+[2026-11-28 05:33:29,066] 获取到 0 场比赛赔率
+[2026-11-28 05:33:29,068] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-11-28 05:33:29,698] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-28 05:33:29,698] 🏆  世界杯2026预测系统 v1.0
+[2026-11-28 05:33:29,698] 🏆  运行时间: 2026-11-28 05:33:29
+[2026-11-28 05:33:29,699] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-28 05:33:29,699] 
+============================================================
+[2026-11-28 05:33:29,699] 步骤 1/6: 数据采集
+[2026-11-28 05:33:29,699] ============================================================
+[2026-11-28 05:33:29,699] 数据缓存已存在
+[2026-11-28 05:33:29,699] 
+============================================================
+[2026-11-28 05:33:29,699] 步骤 2/6: 特征工程
+[2026-11-28 05:33:29,699] ============================================================
+[2026-11-28 05:33:29,701] 特征矩阵已缓存
+[2026-11-28 05:33:29,701] 
+============================================================
+[2026-11-28 05:33:29,701] 步骤 3/6: 模型训练与回测
+[2026-11-28 05:33:29,701] ============================================================
+[2026-11-28 05:33:29,701] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:33:29] main.py 失败
+[2026-11-28 05:33:30,433] ==================================================
+[2026-11-28 05:33:30,433] 多智能体预测系统
+[2026-11-28 05:33:30,433] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:33:30] agents.py 失败
+[05:33:30] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:33:31] apply_finished.py 失败
+[05:33:31] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:45:44] ===== 世界杯2026 每日更新 =====
+[06:45:44] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-29 06:45:46,531] ==================================================
+[2026-11-29 06:45:46,531] 获取实时赔率 (The Odds API)...
+[2026-11-29 06:45:46,531] ==================================================
+[2026-11-29 06:45:46,565] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-29 06:45:47,211] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-29 06:45:47,211] 🏆  世界杯2026预测系统 v1.0
+[2026-11-29 06:45:47,211] 🏆  运行时间: 2026-11-29 06:45:47
+[2026-11-29 06:45:47,211] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-29 06:45:47,211] 
+============================================================
+[2026-11-29 06:45:47,211] 步骤 1/6: 数据采集
+[2026-11-29 06:45:47,211] ============================================================
+[2026-11-29 06:45:47,211] 数据缓存已存在
+[2026-11-29 06:45:47,212] 
+============================================================
+[2026-11-29 06:45:47,212] 步骤 2/6: 特征工程
+[2026-11-29 06:45:47,212] ============================================================
+[2026-11-29 06:45:47,212] 特征矩阵已缓存
+[2026-11-29 06:45:47,212] 
+============================================================
+[2026-11-29 06:45:47,212] 步骤 3/6: 模型训练与回测
+[2026-11-29 06:45:47,212] ============================================================
+[2026-11-29 06:45:47,212] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:45:47] main.py 失败
+[2026-11-29 06:45:48,570] ==================================================
+[2026-11-29 06:45:48,570] 多智能体预测系统
+[2026-11-29 06:45:48,570] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:45:48] agents.py 失败
+[06:45:48] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:45:49] apply_finished.py 失败
+[06:45:49] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:54:05] ===== 世界杯2026 每日更新 =====
+[06:54:05] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-11-30 06:54:07,912] ==================================================
+[2026-11-30 06:54:07,913] 获取实时赔率 (The Odds API)...
+[2026-11-30 06:54:07,913] ==================================================
+[2026-11-30 06:54:07,984] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-30 06:54:10,388] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-30 06:54:10,388] 🏆  世界杯2026预测系统 v1.0
+[2026-11-30 06:54:10,388] 🏆  运行时间: 2026-11-30 06:54:10
+[2026-11-30 06:54:10,389] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-11-30 06:54:10,389] 
+============================================================
+[2026-11-30 06:54:10,389] 步骤 1/6: 数据采集
+[2026-11-30 06:54:10,389] ============================================================
+[2026-11-30 06:54:10,443] 数据缓存已存在
+[2026-11-30 06:54:10,445] 
+============================================================
+[2026-11-30 06:54:10,446] 步骤 2/6: 特征工程
+[2026-11-30 06:54:10,446] ============================================================
+[2026-11-30 06:54:10,447] 特征矩阵已缓存
+[2026-11-30 06:54:10,448] 
+============================================================
+[2026-11-30 06:54:10,448] 步骤 3/6: 模型训练与回测
+[2026-11-30 06:54:10,448] ============================================================
+[2026-11-30 06:54:10,449] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:54:10] main.py 失败
+[2026-11-30 06:54:11,818] ==================================================
+[2026-11-30 06:54:11,818] 多智能体预测系统
+[2026-11-30 06:54:11,818] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:54:11] agents.py 失败
+[06:54:11] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:54:12] apply_finished.py 失败
+[06:54:12] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:23:46] ===== 世界杯2026 每日更新 =====
+[05:23:46] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-01 05:23:49,873] ==================================================
+[2026-12-01 05:23:49,873] 获取实时赔率 (The Odds API)...
+[2026-12-01 05:23:49,873] ==================================================
+[2026-12-01 05:23:50,576] 获取到 0 场比赛赔率
+[2026-12-01 05:23:50,580] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-01 05:23:51,388] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-01 05:23:51,389] 🏆  世界杯2026预测系统 v1.0
+[2026-12-01 05:23:51,394] 🏆  运行时间: 2026-12-01 05:23:51
+[2026-12-01 05:23:51,395] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-01 05:23:51,395] 
+============================================================
+[2026-12-01 05:23:51,395] 步骤 1/6: 数据采集
+[2026-12-01 05:23:51,395] ============================================================
+[2026-12-01 05:23:51,395] 数据缓存已存在
+[2026-12-01 05:23:51,396] 
+============================================================
+[2026-12-01 05:23:51,396] 步骤 2/6: 特征工程
+[2026-12-01 05:23:51,396] ============================================================
+[2026-12-01 05:23:51,399] 特征矩阵已缓存
+[2026-12-01 05:23:51,399] 
+============================================================
+[2026-12-01 05:23:51,399] 步骤 3/6: 模型训练与回测
+[2026-12-01 05:23:51,399] ============================================================
+[2026-12-01 05:23:51,399] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:23:51] main.py 失败
+[2026-12-01 05:23:52,240] ==================================================
+[2026-12-01 05:23:52,241] 多智能体预测系统
+[2026-12-01 05:23:52,241] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:23:52] agents.py 失败
+[05:23:52] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:23:52] apply_finished.py 失败
+[05:23:52] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:24:20] ===== 世界杯2026 每日更新 =====
+[05:24:20] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-02 05:24:24,775] ==================================================
+[2026-12-02 05:24:24,776] 获取实时赔率 (The Odds API)...
+[2026-12-02 05:24:24,776] ==================================================
+[2026-12-02 05:24:25,773] 获取到 0 场比赛赔率
+[2026-12-02 05:24:25,776] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-02 05:24:26,671] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-02 05:24:26,671] 🏆  世界杯2026预测系统 v1.0
+[2026-12-02 05:24:26,671] 🏆  运行时间: 2026-12-02 05:24:26
+[2026-12-02 05:24:26,671] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-02 05:24:26,671] 
+============================================================
+[2026-12-02 05:24:26,671] 步骤 1/6: 数据采集
+[2026-12-02 05:24:26,671] ============================================================
+[2026-12-02 05:24:26,671] 数据缓存已存在
+[2026-12-02 05:24:26,671] 
+============================================================
+[2026-12-02 05:24:26,671] 步骤 2/6: 特征工程
+[2026-12-02 05:24:26,672] ============================================================
+[2026-12-02 05:24:26,672] 特征矩阵已缓存
+[2026-12-02 05:24:26,672] 
+============================================================
+[2026-12-02 05:24:26,672] 步骤 3/6: 模型训练与回测
+[2026-12-02 05:24:26,672] ============================================================
+[2026-12-02 05:24:26,672] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:24:26] main.py 失败
+[2026-12-02 05:24:27,313] ==================================================
+[2026-12-02 05:24:27,314] 多智能体预测系统
+[2026-12-02 05:24:27,314] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:24:27] agents.py 失败
+[05:24:27] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:24:28] apply_finished.py 失败
+[05:24:28] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:50:26] ===== 世界杯2026 每日更新 =====
+[06:50:26] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-03 06:50:28,180] ==================================================
+[2026-12-03 06:50:28,180] 获取实时赔率 (The Odds API)...
+[2026-12-03 06:50:28,180] ==================================================
+[2026-12-03 06:50:28,200] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-03 06:50:28,834] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-03 06:50:28,834] 🏆  世界杯2026预测系统 v1.0
+[2026-12-03 06:50:28,835] 🏆  运行时间: 2026-12-03 06:50:28
+[2026-12-03 06:50:28,835] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-03 06:50:28,835] 
+============================================================
+[2026-12-03 06:50:28,835] 步骤 1/6: 数据采集
+[2026-12-03 06:50:28,835] ============================================================
+[2026-12-03 06:50:28,835] 数据缓存已存在
+[2026-12-03 06:50:28,835] 
+============================================================
+[2026-12-03 06:50:28,835] 步骤 2/6: 特征工程
+[2026-12-03 06:50:28,835] ============================================================
+[2026-12-03 06:50:28,835] 特征矩阵已缓存
+[2026-12-03 06:50:28,835] 
+============================================================
+[2026-12-03 06:50:28,835] 步骤 3/6: 模型训练与回测
+[2026-12-03 06:50:28,835] ============================================================
+[2026-12-03 06:50:28,835] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:50:28] main.py 失败
+[2026-12-03 06:50:29,701] ==================================================
+[2026-12-03 06:50:29,701] 多智能体预测系统
+[2026-12-03 06:50:29,701] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:50:29] agents.py 失败
+[06:50:29] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:50:31] apply_finished.py 失败
+[06:50:31] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:15:00] ===== 世界杯2026 每日更新 =====
+[05:15:00] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-04 05:15:02,148] ==================================================
+[2026-12-04 05:15:02,148] 获取实时赔率 (The Odds API)...
+[2026-12-04 05:15:02,148] ==================================================
+[2026-12-04 05:15:02,166] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-04 05:15:03,450] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-04 05:15:03,450] 🏆  世界杯2026预测系统 v1.0
+[2026-12-04 05:15:03,450] 🏆  运行时间: 2026-12-04 05:15:03
+[2026-12-04 05:15:03,450] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-04 05:15:03,450] 
+============================================================
+[2026-12-04 05:15:03,450] 步骤 1/6: 数据采集
+[2026-12-04 05:15:03,450] ============================================================
+[2026-12-04 05:15:03,451] 数据缓存已存在
+[2026-12-04 05:15:03,451] 
+============================================================
+[2026-12-04 05:15:03,451] 步骤 2/6: 特征工程
+[2026-12-04 05:15:03,451] ============================================================
+[2026-12-04 05:15:03,451] 特征矩阵已缓存
+[2026-12-04 05:15:03,451] 
+============================================================
+[2026-12-04 05:15:03,451] 步骤 3/6: 模型训练与回测
+[2026-12-04 05:15:03,451] ============================================================
+[2026-12-04 05:15:03,451] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:15:03] main.py 失败
+[2026-12-04 05:15:04,163] ==================================================
+[2026-12-04 05:15:04,163] 多智能体预测系统
+[2026-12-04 05:15:04,163] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:15:04] agents.py 失败
+[05:15:04] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:15:05] apply_finished.py 失败
+[05:15:05] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:58:39] ===== 世界杯2026 每日更新 =====
+[05:58:39] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-05 05:58:43,560] ==================================================
+[2026-12-05 05:58:43,560] 获取实时赔率 (The Odds API)...
+[2026-12-05 05:58:43,560] ==================================================
+[2026-12-05 05:58:45,494] 获取到 0 场比赛赔率
+[2026-12-05 05:58:45,510] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-05 05:58:46,136] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-05 05:58:46,136] 🏆  世界杯2026预测系统 v1.0
+[2026-12-05 05:58:46,136] 🏆  运行时间: 2026-12-05 05:58:46
+[2026-12-05 05:58:46,136] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-05 05:58:46,136] 
+============================================================
+[2026-12-05 05:58:46,136] 步骤 1/6: 数据采集
+[2026-12-05 05:58:46,136] ============================================================
+[2026-12-05 05:58:46,136] 数据缓存已存在
+[2026-12-05 05:58:46,136] 
+============================================================
+[2026-12-05 05:58:46,136] 步骤 2/6: 特征工程
+[2026-12-05 05:58:46,136] ============================================================
+[2026-12-05 05:58:46,137] 特征矩阵已缓存
+[2026-12-05 05:58:46,137] 
+============================================================
+[2026-12-05 05:58:46,137] 步骤 3/6: 模型训练与回测
+[2026-12-05 05:58:46,137] ============================================================
+[2026-12-05 05:58:46,137] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:58:46] main.py 失败
+[2026-12-05 05:58:46,900] ==================================================
+[2026-12-05 05:58:46,900] 多智能体预测系统
+[2026-12-05 05:58:46,900] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:58:46] agents.py 失败
+[05:58:46] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:58:47] apply_finished.py 失败
+[05:58:47] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:05:20] ===== 世界杯2026 每日更新 =====
+[05:05:20] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-06 05:05:23,841] ==================================================
+[2026-12-06 05:05:23,842] 获取实时赔率 (The Odds API)...
+[2026-12-06 05:05:23,842] ==================================================
+[2026-12-06 05:05:24,612] 获取到 0 场比赛赔率
+[2026-12-06 05:05:24,615] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-06 05:05:25,391] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-06 05:05:25,392] 🏆  世界杯2026预测系统 v1.0
+[2026-12-06 05:05:25,392] 🏆  运行时间: 2026-12-06 05:05:25
+[2026-12-06 05:05:25,392] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-06 05:05:25,392] 
+============================================================
+[2026-12-06 05:05:25,392] 步骤 1/6: 数据采集
+[2026-12-06 05:05:25,392] ============================================================
+[2026-12-06 05:05:25,392] 数据缓存已存在
+[2026-12-06 05:05:25,392] 
+============================================================
+[2026-12-06 05:05:25,392] 步骤 2/6: 特征工程
+[2026-12-06 05:05:25,392] ============================================================
+[2026-12-06 05:05:25,392] 特征矩阵已缓存
+[2026-12-06 05:05:25,392] 
+============================================================
+[2026-12-06 05:05:25,392] 步骤 3/6: 模型训练与回测
+[2026-12-06 05:05:25,392] ============================================================
+[2026-12-06 05:05:25,392] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:05:25] main.py 失败
+[2026-12-06 05:05:26,014] ==================================================
+[2026-12-06 05:05:26,014] 多智能体预测系统
+[2026-12-06 05:05:26,014] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:05:26] agents.py 失败
+[05:05:26] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:05:26] apply_finished.py 失败
+[05:05:26] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:04:25] ===== 世界杯2026 每日更新 =====
+[05:04:25] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-07 05:04:29,357] ==================================================
+[2026-12-07 05:04:29,358] 获取实时赔率 (The Odds API)...
+[2026-12-07 05:04:29,358] ==================================================
+[2026-12-07 05:04:30,175] 获取到 0 场比赛赔率
+[2026-12-07 05:04:30,178] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-07 05:04:30,790] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-07 05:04:30,790] 🏆  世界杯2026预测系统 v1.0
+[2026-12-07 05:04:30,790] 🏆  运行时间: 2026-12-07 05:04:30
+[2026-12-07 05:04:30,791] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-07 05:04:30,791] 
+============================================================
+[2026-12-07 05:04:30,791] 步骤 1/6: 数据采集
+[2026-12-07 05:04:30,791] ============================================================
+[2026-12-07 05:04:30,791] 数据缓存已存在
+[2026-12-07 05:04:30,791] 
+============================================================
+[2026-12-07 05:04:30,791] 步骤 2/6: 特征工程
+[2026-12-07 05:04:30,791] ============================================================
+[2026-12-07 05:04:30,791] 特征矩阵已缓存
+[2026-12-07 05:04:30,791] 
+============================================================
+[2026-12-07 05:04:30,791] 步骤 3/6: 模型训练与回测
+[2026-12-07 05:04:30,791] ============================================================
+[2026-12-07 05:04:30,791] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:04:30] main.py 失败
+[2026-12-07 05:04:31,396] ==================================================
+[2026-12-07 05:04:31,396] 多智能体预测系统
+[2026-12-07 05:04:31,397] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:04:31] agents.py 失败
+[05:04:31] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:04:32] apply_finished.py 失败
+[05:04:32] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:54:20] ===== 世界杯2026 每日更新 =====
+[05:54:20] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-08 05:54:21,997] ==================================================
+[2026-12-08 05:54:21,997] 获取实时赔率 (The Odds API)...
+[2026-12-08 05:54:21,997] ==================================================
+[2026-12-08 05:54:22,010] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-08 05:54:22,714] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-08 05:54:22,714] 🏆  世界杯2026预测系统 v1.0
+[2026-12-08 05:54:22,715] 🏆  运行时间: 2026-12-08 05:54:22
+[2026-12-08 05:54:22,715] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-08 05:54:22,715] 
+============================================================
+[2026-12-08 05:54:22,715] 步骤 1/6: 数据采集
+[2026-12-08 05:54:22,715] ============================================================
+[2026-12-08 05:54:22,715] 数据缓存已存在
+[2026-12-08 05:54:22,715] 
+============================================================
+[2026-12-08 05:54:22,715] 步骤 2/6: 特征工程
+[2026-12-08 05:54:22,715] ============================================================
+[2026-12-08 05:54:22,716] 特征矩阵已缓存
+[2026-12-08 05:54:22,716] 
+============================================================
+[2026-12-08 05:54:22,716] 步骤 3/6: 模型训练与回测
+[2026-12-08 05:54:22,716] ============================================================
+[2026-12-08 05:54:22,716] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:54:22] main.py 失败
+[2026-12-08 05:54:24,642] ==================================================
+[2026-12-08 05:54:24,642] 多智能体预测系统
+[2026-12-08 05:54:24,642] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:54:24] agents.py 失败
+[05:54:24] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:54:29] apply_finished.py 失败
+[05:54:29] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:33:11] ===== 世界杯2026 每日更新 =====
+[06:33:11] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-09 06:33:14,211] ==================================================
+[2026-12-09 06:33:14,211] 获取实时赔率 (The Odds API)...
+[2026-12-09 06:33:14,211] ==================================================
+[2026-12-09 06:33:15,293] 获取到 0 场比赛赔率
+[2026-12-09 06:33:15,334] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-09 06:33:15,998] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-09 06:33:15,999] 🏆  世界杯2026预测系统 v1.0
+[2026-12-09 06:33:15,999] 🏆  运行时间: 2026-12-09 06:33:15
+[2026-12-09 06:33:15,999] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-09 06:33:15,999] 
+============================================================
+[2026-12-09 06:33:15,999] 步骤 1/6: 数据采集
+[2026-12-09 06:33:15,999] ============================================================
+[2026-12-09 06:33:15,999] 数据缓存已存在
+[2026-12-09 06:33:15,999] 
+============================================================
+[2026-12-09 06:33:15,999] 步骤 2/6: 特征工程
+[2026-12-09 06:33:15,999] ============================================================
+[2026-12-09 06:33:15,999] 特征矩阵已缓存
+[2026-12-09 06:33:15,999] 
+============================================================
+[2026-12-09 06:33:15,999] 步骤 3/6: 模型训练与回测
+[2026-12-09 06:33:15,999] ============================================================
+[2026-12-09 06:33:16,000] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:33:16] main.py 失败
+[2026-12-09 06:33:16,655] ==================================================
+[2026-12-09 06:33:16,655] 多智能体预测系统
+[2026-12-09 06:33:16,655] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:33:16] agents.py 失败
+[06:33:16] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:33:17] apply_finished.py 失败
+[06:33:17] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:11:23] ===== 世界杯2026 每日更新 =====
+[05:11:23] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-10 05:11:25,783] ==================================================
+[2026-12-10 05:11:25,784] 获取实时赔率 (The Odds API)...
+[2026-12-10 05:11:25,784] ==================================================
+[2026-12-10 05:11:26,469] 获取到 0 场比赛赔率
+[2026-12-10 05:11:26,472] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-10 05:11:27,179] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-10 05:11:27,179] 🏆  世界杯2026预测系统 v1.0
+[2026-12-10 05:11:27,179] 🏆  运行时间: 2026-12-10 05:11:27
+[2026-12-10 05:11:27,179] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-10 05:11:27,179] 
+============================================================
+[2026-12-10 05:11:27,179] 步骤 1/6: 数据采集
+[2026-12-10 05:11:27,179] ============================================================
+[2026-12-10 05:11:27,179] 数据缓存已存在
+[2026-12-10 05:11:27,179] 
+============================================================
+[2026-12-10 05:11:27,179] 步骤 2/6: 特征工程
+[2026-12-10 05:11:27,179] ============================================================
+[2026-12-10 05:11:27,179] 特征矩阵已缓存
+[2026-12-10 05:11:27,179] 
+============================================================
+[2026-12-10 05:11:27,179] 步骤 3/6: 模型训练与回测
+[2026-12-10 05:11:27,180] ============================================================
+[2026-12-10 05:11:27,180] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:11:27] main.py 失败
+[2026-12-10 05:11:27,812] ==================================================
+[2026-12-10 05:11:27,812] 多智能体预测系统
+[2026-12-10 05:11:27,812] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:11:27] agents.py 失败
+[05:11:27] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:11:28] apply_finished.py 失败
+[05:11:28] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:12:44] ===== 世界杯2026 每日更新 =====
+[05:12:44] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-11 05:12:46,721] ==================================================
+[2026-12-11 05:12:46,721] 获取实时赔率 (The Odds API)...
+[2026-12-11 05:12:46,721] ==================================================
+[2026-12-11 05:12:46,738] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-11 05:12:47,583] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-11 05:12:47,584] 🏆  世界杯2026预测系统 v1.0
+[2026-12-11 05:12:47,584] 🏆  运行时间: 2026-12-11 05:12:47
+[2026-12-11 05:12:47,584] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-11 05:12:47,584] 
+============================================================
+[2026-12-11 05:12:47,584] 步骤 1/6: 数据采集
+[2026-12-11 05:12:47,584] ============================================================
+[2026-12-11 05:12:47,584] 数据缓存已存在
+[2026-12-11 05:12:47,584] 
+============================================================
+[2026-12-11 05:12:47,584] 步骤 2/6: 特征工程
+[2026-12-11 05:12:47,584] ============================================================
+[2026-12-11 05:12:47,586] 特征矩阵已缓存
+[2026-12-11 05:12:47,586] 
+============================================================
+[2026-12-11 05:12:47,586] 步骤 3/6: 模型训练与回测
+[2026-12-11 05:12:47,586] ============================================================
+[2026-12-11 05:12:47,586] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:12:47] main.py 失败
+[2026-12-11 05:12:48,339] ==================================================
+[2026-12-11 05:12:48,339] 多智能体预测系统
+[2026-12-11 05:12:48,339] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:12:48] agents.py 失败
+[05:12:48] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:12:49] apply_finished.py 失败
+[05:12:49] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:47:34] ===== 世界杯2026 每日更新 =====
+[06:47:34] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-12 06:47:38,457] ==================================================
+[2026-12-12 06:47:38,457] 获取实时赔率 (The Odds API)...
+[2026-12-12 06:47:38,457] ==================================================
+[2026-12-12 06:47:38,964] 获取到 0 场比赛赔率
+[2026-12-12 06:47:39,138] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-12 06:47:40,085] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-12 06:47:40,086] 🏆  世界杯2026预测系统 v1.0
+[2026-12-12 06:47:40,086] 🏆  运行时间: 2026-12-12 06:47:40
+[2026-12-12 06:47:40,086] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-12 06:47:40,086] 
+============================================================
+[2026-12-12 06:47:40,086] 步骤 1/6: 数据采集
+[2026-12-12 06:47:40,086] ============================================================
+[2026-12-12 06:47:40,087] 数据缓存已存在
+[2026-12-12 06:47:40,087] 
+============================================================
+[2026-12-12 06:47:40,087] 步骤 2/6: 特征工程
+[2026-12-12 06:47:40,087] ============================================================
+[2026-12-12 06:47:40,089] 特征矩阵已缓存
+[2026-12-12 06:47:40,089] 
+============================================================
+[2026-12-12 06:47:40,089] 步骤 3/6: 模型训练与回测
+[2026-12-12 06:47:40,089] ============================================================
+[2026-12-12 06:47:40,090] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:47:40] main.py 失败
+[2026-12-12 06:47:40,799] ==================================================
+[2026-12-12 06:47:40,799] 多智能体预测系统
+[2026-12-12 06:47:40,799] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:47:40] agents.py 失败
+[06:47:40] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:47:41] apply_finished.py 失败
+[06:47:41] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:07:39] ===== 世界杯2026 每日更新 =====
+[05:07:39] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-13 05:07:43,856] ==================================================
+[2026-12-13 05:07:43,856] 获取实时赔率 (The Odds API)...
+[2026-12-13 05:07:43,856] ==================================================
+[2026-12-13 05:07:44,967] 获取到 0 场比赛赔率
+[2026-12-13 05:07:44,971] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-13 05:07:45,993] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-13 05:07:46,024] 🏆  世界杯2026预测系统 v1.0
+[2026-12-13 05:07:46,024] 🏆  运行时间: 2026-12-13 05:07:46
+[2026-12-13 05:07:46,024] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-13 05:07:46,024] 
+============================================================
+[2026-12-13 05:07:46,025] 步骤 1/6: 数据采集
+[2026-12-13 05:07:46,025] ============================================================
+[2026-12-13 05:07:46,025] 数据缓存已存在
+[2026-12-13 05:07:46,066] 
+============================================================
+[2026-12-13 05:07:46,066] 步骤 2/6: 特征工程
+[2026-12-13 05:07:46,066] ============================================================
+[2026-12-13 05:07:46,066] 特征矩阵已缓存
+[2026-12-13 05:07:46,066] 
+============================================================
+[2026-12-13 05:07:46,066] 步骤 3/6: 模型训练与回测
+[2026-12-13 05:07:46,067] ============================================================
+[2026-12-13 05:07:46,125] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:07:46] main.py 失败
+[2026-12-13 05:07:46,984] ==================================================
+[2026-12-13 05:07:46,984] 多智能体预测系统
+[2026-12-13 05:07:46,984] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:07:47] agents.py 失败
+[05:07:47] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:07:47] apply_finished.py 失败
+[05:07:47] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:46:43] ===== 世界杯2026 每日更新 =====
+[05:46:43] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-14 05:46:48,228] ==================================================
+[2026-12-14 05:46:48,228] 获取实时赔率 (The Odds API)...
+[2026-12-14 05:46:48,228] ==================================================
+[2026-12-14 05:46:49,337] 获取到 0 场比赛赔率
+[2026-12-14 05:46:49,338] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-14 05:46:49,956] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-14 05:46:49,956] 🏆  世界杯2026预测系统 v1.0
+[2026-12-14 05:46:49,956] 🏆  运行时间: 2026-12-14 05:46:49
+[2026-12-14 05:46:49,956] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-14 05:46:49,956] 
+============================================================
+[2026-12-14 05:46:49,956] 步骤 1/6: 数据采集
+[2026-12-14 05:46:49,956] ============================================================
+[2026-12-14 05:46:49,961] 数据缓存已存在
+[2026-12-14 05:46:49,961] 
+============================================================
+[2026-12-14 05:46:49,962] 步骤 2/6: 特征工程
+[2026-12-14 05:46:49,962] ============================================================
+[2026-12-14 05:46:49,962] 特征矩阵已缓存
+[2026-12-14 05:46:49,962] 
+============================================================
+[2026-12-14 05:46:49,962] 步骤 3/6: 模型训练与回测
+[2026-12-14 05:46:49,962] ============================================================
+[2026-12-14 05:46:49,963] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:46:50] main.py 失败
+[2026-12-14 05:46:50,691] ==================================================
+[2026-12-14 05:46:50,691] 多智能体预测系统
+[2026-12-14 05:46:50,691] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:46:50] agents.py 失败
+[05:46:50] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:46:51] apply_finished.py 失败
+[05:46:51] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:25:58] ===== 世界杯2026 每日更新 =====
+[06:25:58] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-15 06:26:03,198] ==================================================
+[2026-12-15 06:26:03,198] 获取实时赔率 (The Odds API)...
+[2026-12-15 06:26:03,198] ==================================================
+[2026-12-15 06:26:03,848] 获取到 0 场比赛赔率
+[2026-12-15 06:26:04,838] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-15 06:26:06,241] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-15 06:26:06,241] 🏆  世界杯2026预测系统 v1.0
+[2026-12-15 06:26:06,241] 🏆  运行时间: 2026-12-15 06:26:06
+[2026-12-15 06:26:06,241] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-15 06:26:06,241] 
+============================================================
+[2026-12-15 06:26:06,241] 步骤 1/6: 数据采集
+[2026-12-15 06:26:06,242] ============================================================
+[2026-12-15 06:26:06,398] 数据缓存已存在
+[2026-12-15 06:26:06,458] 
+============================================================
+[2026-12-15 06:26:06,458] 步骤 2/6: 特征工程
+[2026-12-15 06:26:06,458] ============================================================
+[2026-12-15 06:26:06,459] 特征矩阵已缓存
+[2026-12-15 06:26:06,459] 
+============================================================
+[2026-12-15 06:26:06,459] 步骤 3/6: 模型训练与回测
+[2026-12-15 06:26:06,459] ============================================================
+[2026-12-15 06:26:06,460] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:26:06] main.py 失败
+[2026-12-15 06:26:07,144] ==================================================
+[2026-12-15 06:26:07,144] 多智能体预测系统
+[2026-12-15 06:26:07,144] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:26:07] agents.py 失败
+[06:26:07] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:26:08] apply_finished.py 失败
+[06:26:08] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[07:05:01] ===== 世界杯2026 每日更新 =====
+[07:05:01] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-16 07:05:07,911] ==================================================
+[2026-12-16 07:05:07,911] 获取实时赔率 (The Odds API)...
+[2026-12-16 07:05:07,911] ==================================================
+[2026-12-16 07:05:09,053] 获取到 0 场比赛赔率
+[2026-12-16 07:05:09,232] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-16 07:05:11,151] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-16 07:05:11,151] 🏆  世界杯2026预测系统 v1.0
+[2026-12-16 07:05:11,151] 🏆  运行时间: 2026-12-16 07:05:11
+[2026-12-16 07:05:11,152] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-16 07:05:11,152] 
+============================================================
+[2026-12-16 07:05:11,152] 步骤 1/6: 数据采集
+[2026-12-16 07:05:11,152] ============================================================
+[2026-12-16 07:05:11,152] 数据缓存已存在
+[2026-12-16 07:05:11,152] 
+============================================================
+[2026-12-16 07:05:11,152] 步骤 2/6: 特征工程
+[2026-12-16 07:05:11,152] ============================================================
+[2026-12-16 07:05:11,153] 特征矩阵已缓存
+[2026-12-16 07:05:11,153] 
+============================================================
+[2026-12-16 07:05:11,153] 步骤 3/6: 模型训练与回测
+[2026-12-16 07:05:11,153] ============================================================
+[2026-12-16 07:05:11,153] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[07:05:12] main.py 失败
+[2026-12-16 07:05:14,453] ==================================================
+[2026-12-16 07:05:14,453] 多智能体预测系统
+[2026-12-16 07:05:14,453] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[07:05:14] agents.py 失败
+[07:05:14] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[07:05:16] apply_finished.py 失败
+[07:05:16] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:07:21] ===== 世界杯2026 每日更新 =====
+[05:07:21] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-17 05:07:24,253] ==================================================
+[2026-12-17 05:07:24,253] 获取实时赔率 (The Odds API)...
+[2026-12-17 05:07:24,253] ==================================================
+[2026-12-17 05:07:24,294] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-17 05:07:26,504] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-17 05:07:26,504] 🏆  世界杯2026预测系统 v1.0
+[2026-12-17 05:07:26,504] 🏆  运行时间: 2026-12-17 05:07:26
+[2026-12-17 05:07:26,504] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-17 05:07:26,505] 
+============================================================
+[2026-12-17 05:07:26,505] 步骤 1/6: 数据采集
+[2026-12-17 05:07:26,505] ============================================================
+[2026-12-17 05:07:26,505] 数据缓存已存在
+[2026-12-17 05:07:26,505] 
+============================================================
+[2026-12-17 05:07:26,505] 步骤 2/6: 特征工程
+[2026-12-17 05:07:26,505] ============================================================
+[2026-12-17 05:07:26,505] 特征矩阵已缓存
+[2026-12-17 05:07:26,505] 
+============================================================
+[2026-12-17 05:07:26,505] 步骤 3/6: 模型训练与回测
+[2026-12-17 05:07:26,505] ============================================================
+[2026-12-17 05:07:26,505] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:07:26] main.py 失败
+[2026-12-17 05:07:27,716] ==================================================
+[2026-12-17 05:07:27,716] 多智能体预测系统
+[2026-12-17 05:07:27,716] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[05:07:27] agents.py 失败
+[05:07:27] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:07:28] apply_finished.py 失败
+[05:07:28] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:35:38] ===== 世界杯2026 每日更新 =====
+[06:35:38] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-18 06:35:42,765] ==================================================
+[2026-12-18 06:35:42,765] 获取实时赔率 (The Odds API)...
+[2026-12-18 06:35:42,765] ==================================================
+[2026-12-18 06:35:43,475] 获取到 0 场比赛赔率
+[2026-12-18 06:35:43,478] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-18 06:35:44,293] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-18 06:35:44,293] 🏆  世界杯2026预测系统 v1.0
+[2026-12-18 06:35:44,293] 🏆  运行时间: 2026-12-18 06:35:44
+[2026-12-18 06:35:44,293] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-18 06:35:44,293] 
+============================================================
+[2026-12-18 06:35:44,293] 步骤 1/6: 数据采集
+[2026-12-18 06:35:44,293] ============================================================
+[2026-12-18 06:35:44,293] 数据缓存已存在
+[2026-12-18 06:35:44,293] 
+============================================================
+[2026-12-18 06:35:44,293] 步骤 2/6: 特征工程
+[2026-12-18 06:35:44,293] ============================================================
+[2026-12-18 06:35:44,294] 特征矩阵已缓存
+[2026-12-18 06:35:44,294] 
+============================================================
+[2026-12-18 06:35:44,294] 步骤 3/6: 模型训练与回测
+[2026-12-18 06:35:44,294] ============================================================
+[2026-12-18 06:35:44,294] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:35:44] main.py 失败
+[2026-12-18 06:35:45,147] ==================================================
+[2026-12-18 06:35:45,148] 多智能体预测系统
+[2026-12-18 06:35:45,148] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:35:45] agents.py 失败
+[06:35:45] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:35:45] apply_finished.py 失败
+[06:35:45] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:51:35] ===== 世界杯2026 每日更新 =====
+[06:51:35] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-19 06:51:37,996] ==================================================
+[2026-12-19 06:51:37,996] 获取实时赔率 (The Odds API)...
+[2026-12-19 06:51:37,996] ==================================================
+[2026-12-19 06:51:38,783] 获取到 0 场比赛赔率
+[2026-12-19 06:51:38,812] 获取赔率失败: local variable 'h_odds' referenced before assignment
+[2026-12-19 06:51:39,690] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-19 06:51:39,690] 🏆  世界杯2026预测系统 v1.0
+[2026-12-19 06:51:39,691] 🏆  运行时间: 2026-12-19 06:51:39
+[2026-12-19 06:51:39,691] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-19 06:51:39,691] 
+============================================================
+[2026-12-19 06:51:39,691] 步骤 1/6: 数据采集
+[2026-12-19 06:51:39,691] ============================================================
+[2026-12-19 06:51:39,691] 数据缓存已存在
+[2026-12-19 06:51:39,691] 
+============================================================
+[2026-12-19 06:51:39,692] 步骤 2/6: 特征工程
+[2026-12-19 06:51:39,692] ============================================================
+[2026-12-19 06:51:39,692] 特征矩阵已缓存
+[2026-12-19 06:51:39,692] 
+============================================================
+[2026-12-19 06:51:39,692] 步骤 3/6: 模型训练与回测
+[2026-12-19 06:51:39,692] ============================================================
+[2026-12-19 06:51:39,692] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:51:39] main.py 失败
+[2026-12-19 06:51:40,481] ==================================================
+[2026-12-19 06:51:40,482] 多智能体预测系统
+[2026-12-19 06:51:40,482] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:51:40] agents.py 失败
+[06:51:40] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:51:41] apply_finished.py 失败
+[06:51:41] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:28:30] ===== 世界杯2026 每日更新 =====
+[06:28:30] 获取最新赔率数据...
+/Users/mac13/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[2026-12-20 06:28:33,161] ==================================================
+[2026-12-20 06:28:33,162] 获取实时赔率 (The Odds API)...
+[2026-12-20 06:28:33,162] ==================================================
+[2026-12-20 06:28:33,211] 获取赔率失败: HTTPSConnectionPool(host='api.the-odds-api.com', port=443): Max retries exceeded with url: /v4/sports/soccer_fifa_world_cup/odds?apiKey=99459d111ea685ab723b0385811713be&regions=us%2Cuk%2Ceu&markets=h2h%2Ctotals (Caused by NameResolutionError("HTTPSConnection(host='api.the-odds-api.com', port=443): Failed to resolve 'api.the-odds-api.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-20 06:28:35,661] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-20 06:28:35,661] 🏆  世界杯2026预测系统 v1.0
+[2026-12-20 06:28:35,662] 🏆  运行时间: 2026-12-20 06:28:35
+[2026-12-20 06:28:35,662] 🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆🏆
+[2026-12-20 06:28:35,662] 
+============================================================
+[2026-12-20 06:28:35,662] 步骤 1/6: 数据采集
+[2026-12-20 06:28:35,662] ============================================================
+[2026-12-20 06:28:35,812] 数据缓存已存在
+[2026-12-20 06:28:36,054] 
+============================================================
+[2026-12-20 06:28:36,054] 步骤 2/6: 特征工程
+[2026-12-20 06:28:36,054] ============================================================
+[2026-12-20 06:28:36,057] 特征矩阵已缓存
+[2026-12-20 06:28:36,057] 
+============================================================
+[2026-12-20 06:28:36,057] 步骤 3/6: 模型训练与回测
+[2026-12-20 06:28:36,057] ============================================================
+[2026-12-20 06:28:36,140] 模型已存在 (如需重新训练请删除 models/ 目录)
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 383, in <module>
+    run_pipeline()
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 353, in run_pipeline
+    if not step_model_training():
+  File "/Users/mac13/workspace/worldcup_predictor/main.py", line 85, in step_model_training
+    feature_df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:28:36] main.py 失败
+[2026-12-20 06:28:37,062] ==================================================
+[2026-12-20 06:28:37,063] 多智能体预测系统
+[2026-12-20 06:28:37,063] ==================================================
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1369, in <module>
+    results, leaderboard = generate_agent_predictions()
+  File "/Users/mac13/workspace/worldcup_predictor/agents.py", line 1049, in generate_agent_predictions
+    predictions = pickle.load(open(pred_path, "rb"))
+ModuleNotFoundError: No module named 'pyarrow'
+[06:28:37] agents.py 失败
+[06:28:37] 应用已完成比赛结果...
+Applying 68 finished match(es)...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 319, in <module>
+    main()
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 293, in main
+    apply_to_pickle(finished)
+  File "/Users/mac13/workspace/worldcup_predictor/apply_finished.py", line 39, in apply_to_pickle
+    df = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[06:28:37] apply_finished.py 失败
+[06:28:37] 当前智能体权重:
+    轮次: group_1
+      稳健派: 1.040
+      激进派: 1.040
+      价值派: 1.040
+      防守派: 0.985
+      数据派: 1.040
+      爆冷派: 0.986
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/Users/mac13/workspace/worldcup_predictor/visualizer.py", line 32, in load_all_data
+    data["predictions"] = pickle.load(f)
+ModuleNotFoundError: No module named 'pyarrow'
+[05:51:02] ===== 英超 2026-27 每日更新 =====
+[05:51:02] 获取最新数据...
+[2026-12-21 05:51:16,904] 比赛数据: 共 2059 场，当前赛季 159 场（ESPN 新增 9 场，最新日期 2026-12-20）
+[2026-12-21 05:51:19,869] 未开赛英超比赛: 22 场
+[2026-12-21 05:51:24,501] 球员榜单: 50 人（射手/助攻榜前 25 并集）
+[2026-12-21 05:51:31,713] 重点复盘数据: 利物浦 2-1 托特纳姆热刺 · 事件 3 球 · 黄牌 7
+[05:51:31] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[05:51:32] epl_engine.py 失败
+[05:51:32] 生成仪表盘...
+[2026-12-21 05:51:32,960] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (150 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[06:30:24] ===== 英超 2026-27 每日更新 =====
+[06:30:24] 获取最新数据...
+[2026-12-22 06:30:26,920] ESPN 2026-12-15 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-22 06:30:26,931] ESPN 2026-12-16 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-22 06:30:26,940] ESPN 2026-12-17 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-22 06:30:26,948] ESPN 2026-12-18 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-22 06:30:26,958] ESPN 2026-12-19 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-22 06:30:26,966] ESPN 2026-12-20 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-22 06:30:26,977] ESPN 2026-12-21 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-22 06:30:27,075] 比赛数据: 共 2050 场，当前赛季 150 场（ESPN 新增 0 场，最新日期 2026-12-14）
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1346, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1257, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1303, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1252, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1012, in _send_output
+    self.send(msg)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 952, in send
+    self.connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1419, in connect
+    super().connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 923, in connect
+    self.sock = self._create_connection(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 822, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 953, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 577, in <module>
+    collect_all()
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 570, in collect_all
+    fixtures = fetch_upcoming_odds()
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 191, in fetch_upcoming_odds
+    raw = json.loads(_get(url, timeout=25))
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 61, in _get
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 517, in open
+    response = self._open(req, data)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 534, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1389, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1349, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[06:30:27] epl_data.py 失败
+[06:30:27] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[06:30:29] epl_engine.py 失败
+[06:30:29] 生成仪表盘...
+[2026-12-22 06:30:30,455] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (150 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[05:03:00] ===== 英超 2026-27 每日更新 =====
+[05:03:00] 获取最新数据...
+[2026-12-23 05:03:16,578] 比赛数据: 共 2060 场，当前赛季 160 场（ESPN 新增 10 场，最新日期 2026-12-21）
+[2026-12-23 05:03:18,002] 未开赛英超比赛: 21 场
+[2026-12-23 05:03:23,498] 球员榜单: 50 人（射手/助攻榜前 25 并集）
+[2026-12-23 05:03:29,951] 重点复盘数据: 利物浦 2-1 托特纳姆热刺 · 事件 3 球 · 黄牌 7
+[05:03:30] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[05:03:30] epl_engine.py 失败
+[05:03:30] 生成仪表盘...
+[2026-12-23 05:03:31,151] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (150 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[05:59:45] ===== 英超 2026-27 每日更新 =====
+[05:59:45] 获取最新数据...
+[2026-12-24 06:00:05,103] 比赛数据: 共 2060 场，当前赛季 160 场（ESPN 新增 10 场，最新日期 2026-12-21）
+[2026-12-24 06:00:06,409] 未开赛英超比赛: 21 场
+[2026-12-24 06:00:15,850] 球员榜单: 50 人（射手/助攻榜前 25 并集）
+[2026-12-24 06:00:22,596] 重点复盘数据: 利物浦 2-1 托特纳姆热刺 · 事件 3 球 · 黄牌 7
+[06:00:22] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[06:00:23] epl_engine.py 失败
+[06:00:23] 生成仪表盘...
+[2026-12-24 06:00:24,101] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (150 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[05:09:29] ===== 英超 2026-27 每日更新 =====
+[05:09:29] 获取最新数据...
+[2026-12-25 05:09:31,352] ESPN 2026-12-15 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,361] ESPN 2026-12-16 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,369] ESPN 2026-12-17 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,376] ESPN 2026-12-18 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,384] ESPN 2026-12-19 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,391] ESPN 2026-12-20 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,399] ESPN 2026-12-21 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,407] ESPN 2026-12-22 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,414] ESPN 2026-12-23 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,422] ESPN 2026-12-24 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-25 05:09:31,434] 比赛数据: 共 2050 场，当前赛季 150 场（ESPN 新增 0 场，最新日期 2026-12-14）
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1346, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1257, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1303, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1252, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1012, in _send_output
+    self.send(msg)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 952, in send
+    self.connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1419, in connect
+    super().connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 923, in connect
+    self.sock = self._create_connection(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 822, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 953, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 577, in <module>
+    collect_all()
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 570, in collect_all
+    fixtures = fetch_upcoming_odds()
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 191, in fetch_upcoming_odds
+    raw = json.loads(_get(url, timeout=25))
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 61, in _get
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 517, in open
+    response = self._open(req, data)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 534, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1389, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1349, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[05:09:31] epl_data.py 失败
+[05:09:31] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[05:09:32] epl_engine.py 失败
+[05:09:32] 生成仪表盘...
+[2026-12-25 05:09:34,318] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (150 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[05:17:09] ===== 英超 2026-27 每日更新 =====
+[05:17:09] 获取最新数据...
+[2026-12-26 05:17:32,556] 比赛数据: 共 2060 场，当前赛季 160 场（ESPN 新增 10 场，最新日期 2026-12-21）
+[2026-12-26 05:17:35,931] 未开赛英超比赛: 21 场
+[2026-12-26 05:17:40,040] 球员榜单: 50 人（射手/助攻榜前 25 并集）
+[2026-12-26 05:17:46,414] 重点复盘数据: 利物浦 2-1 托特纳姆热刺 · 事件 3 球 · 黄牌 7
+[05:17:46] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[05:17:47] epl_engine.py 失败
+[05:17:47] 生成仪表盘...
+[2026-12-26 05:17:47,729] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (150 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[05:05:38] ===== 英超 2026-27 每日更新 =====
+[05:05:38] 获取最新数据...
+[2026-12-27 05:05:41,172] ESPN 2026-12-15 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,182] ESPN 2026-12-16 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,191] ESPN 2026-12-17 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,200] ESPN 2026-12-18 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,210] ESPN 2026-12-19 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,223] ESPN 2026-12-20 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,235] ESPN 2026-12-21 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,247] ESPN 2026-12-22 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,259] ESPN 2026-12-23 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,269] ESPN 2026-12-24 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,407] ESPN 2026-12-25 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,437] ESPN 2026-12-26 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-27 05:05:41,457] 比赛数据: 共 2050 场，当前赛季 150 场（ESPN 新增 0 场，最新日期 2026-12-14）
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1346, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1257, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1303, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1252, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1012, in _send_output
+    self.send(msg)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 952, in send
+    self.connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1419, in connect
+    super().connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 923, in connect
+    self.sock = self._create_connection(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 822, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 953, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 677, in <module>
+    collect_all()
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 670, in collect_all
+    fixtures = fetch_upcoming_odds()
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 191, in fetch_upcoming_odds
+    raw = json.loads(_get(url, timeout=25))
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 61, in _get
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 517, in open
+    response = self._open(req, data)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 534, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1389, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1349, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[05:05:41] epl_data.py 失败
+[05:05:41] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[05:05:44] epl_engine.py 失败
+[05:05:44] 生成仪表盘...
+[2026-12-27 05:05:45,615] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (174 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[05:39:24] ===== 英超 2026-27 每日更新 =====
+[05:39:24] 获取最新数据...
+[2026-12-28 05:39:42,266] 比赛数据: 共 2070 场，当前赛季 170 场（ESPN 新增 20 场，最新日期 2026-12-27）
+[2026-12-28 05:39:44,332] 未开赛英超比赛: 20 场
+[2026-12-28 05:39:50,497] 球员榜单: 53 人（射手/助攻榜前 25 并集）
+[2026-12-28 05:39:55,817] 重点复盘数据: 利物浦 2-1 托特纳姆热刺 · 进球 3 · 黄牌 7 · 换人 9 · 阵型 {'home': '4-2-3-1', 'away': '4-2-3-1'}
+[05:39:55] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[05:39:57] epl_engine.py 失败
+[05:39:57] 生成仪表盘...
+[2026-12-28 05:39:57,866] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (174 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[06:07:41] ===== 英超 2026-27 每日更新 =====
+[06:07:41] 获取最新数据...
+[2026-12-29 06:07:59,396] 比赛数据: 共 2070 场，当前赛季 170 场（ESPN 新增 20 场，最新日期 2026-12-27）
+[2026-12-29 06:08:01,615] 未开赛英超比赛: 20 场
+[2026-12-29 06:08:04,878] 球员榜单: 50 人（射手/助攻榜前 25 并集）
+[2026-12-29 06:08:10,326] 重点复盘数据: 利物浦 2-1 托特纳姆热刺 · 进球 3 · 黄牌 7 · 换人 9 · 阵型 {'home': '4-2-3-1', 'away': '4-2-3-1'}
+[06:08:10] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[06:08:11] epl_engine.py 失败
+[06:08:11] 生成仪表盘...
+[2026-12-29 06:08:12,260] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (174 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[06:46:40] ===== 英超 2026-27 每日更新 =====
+[06:46:40] 获取最新数据...
+[2026-12-30 06:47:16,069] 比赛数据: 共 2073 场，当前赛季 173 场（ESPN 新增 23 场，最新日期 2026-12-29）
+[2026-12-30 06:47:17,487] 未开赛英超比赛: 17 场
+[2026-12-30 06:47:21,488] 球员榜单: 50 人（射手/助攻榜前 25 并集）
+[2026-12-30 06:47:27,975] 重点复盘数据: 利物浦 2-1 托特纳姆热刺 · 进球 3 · 黄牌 7 · 换人 9 · 阵型 {'home': '4-2-3-1', 'away': '4-2-3-1'}
+[06:47:28] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[06:47:29] epl_engine.py 失败
+[06:47:29] 生成仪表盘...
+[2026-12-30 06:47:29,936] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (174 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
