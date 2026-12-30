@@ -12157,3 +12157,79 @@ ModuleNotFoundError: No module named 'scipy'
 [06:47:29] 生成仪表盘...
 [2026-12-30 06:47:29,936] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (174 KB)
 /Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found
+[05:17:11] ===== 英超 2026-27 每日更新 =====
+[05:17:11] 获取最新数据...
+[2026-12-31 05:17:14,184] ESPN 2026-12-15 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,194] ESPN 2026-12-16 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,203] ESPN 2026-12-17 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,212] ESPN 2026-12-18 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,222] ESPN 2026-12-19 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,232] ESPN 2026-12-20 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,241] ESPN 2026-12-21 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,249] ESPN 2026-12-22 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,258] ESPN 2026-12-23 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,267] ESPN 2026-12-24 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,276] ESPN 2026-12-25 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,285] ESPN 2026-12-26 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,294] ESPN 2026-12-27 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,302] ESPN 2026-12-28 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,311] ESPN 2026-12-29 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,320] ESPN 2026-12-30 抓取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[2026-12-31 05:17:14,329] 比赛数据: 共 2050 场，当前赛季 150 场（ESPN 新增 0 场，最新日期 2026-12-14）
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1346, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1257, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1303, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1252, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1012, in _send_output
+    self.send(msg)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 952, in send
+    self.connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1419, in connect
+    super().connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 923, in connect
+    self.sock = self._create_connection(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 822, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 953, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 677, in <module>
+    collect_all()
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 670, in collect_all
+    fixtures = fetch_upcoming_odds()
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 191, in fetch_upcoming_odds
+    raw = json.loads(_get(url, timeout=25))
+  File "/Users/mac13/workspace/worldcup_predictor/epl_data.py", line 61, in _get
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 517, in open
+    response = self._open(req, data)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 534, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1389, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1349, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[05:17:14] epl_data.py 失败
+[05:17:14] 运行预测模型...
+Traceback (most recent call last):
+  File "/Users/mac13/workspace/worldcup_predictor/epl_engine.py", line 11, in <module>
+    from scipy.stats import poisson
+ModuleNotFoundError: No module named 'scipy'
+[05:17:15] epl_engine.py 失败
+[05:17:15] 生成仪表盘...
+[2026-12-31 05:17:17,082] 仪表盘已生成: /Users/mac13/workspace/worldcup_predictor/output/index.html (163 KB)
+/Users/mac13/workspace/worldcup_predictor/daily_update.sh: line 31: npx: command not found

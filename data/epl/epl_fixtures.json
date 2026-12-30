@@ -1,234 +1,31 @@
 [
  {
-  "event_id": "dd26c58d8d16d61459d2f466db206ed5",
-  "commence_time": "2026-12-30T19:30:00Z",
-  "home": "Fulham",
-  "away": "Arsenal",
-  "home_name": "Fulham",
-  "away_name": "Arsenal",
-  "books": 43,
-  "avg_odds": {
-   "H": 6.72,
-   "D": 4.21,
-   "A": 1.5
-  },
-  "best_odds": {
-   "H": 7.6,
-   "D": 4.41,
-   "A": 1.56
-  },
-  "implied": {
-   "H": 0.1414,
-   "D": 0.2257,
-   "A": 0.6329
-  },
-  "drift": {
-   "H": -0.0004,
-   "D": -0.0003,
-   "A": 0.0007
-  }
- },
- {
-  "event_id": "614e16c3fea8e90c03ccb61f5f66eea7",
-  "commence_time": "2026-12-30T19:30:00Z",
-  "home": "Crystal Palace",
-  "away": "Bournemouth",
-  "home_name": "Crystal Palace",
-  "away_name": "Bournemouth",
-  "books": 43,
-  "avg_odds": {
-   "H": 3.59,
-   "D": 3.58,
-   "A": 2.01
-  },
-  "best_odds": {
-   "H": 3.85,
-   "D": 3.8,
-   "A": 2.12
-  },
-  "implied": {
-   "H": 0.264,
-   "D": 0.2645,
-   "A": 0.4715
-  },
-  "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
-  }
- },
- {
-  "event_id": "59173e89b34c91bdb63264dfe7bc8d44",
-  "commence_time": "2026-12-30T19:30:00Z",
-  "home": "Coventry",
-  "away": "Brentford",
-  "home_name": "Coventry City",
-  "away_name": "Brentford",
-  "books": 43,
-  "avg_odds": {
-   "H": 4.52,
-   "D": 4.06,
-   "A": 1.7
-  },
-  "best_odds": {
-   "H": 4.9,
-   "D": 4.35,
-   "A": 1.77
-  },
-  "implied": {
-   "H": 0.2097,
-   "D": 0.2335,
-   "A": 0.5568
-  },
-  "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
-  }
- },
- {
-  "event_id": "f75d58e41afc77de7f5e1fbf892a579d",
-  "commence_time": "2026-12-30T19:30:00Z",
-  "home": "Man United",
-  "away": "Sunderland",
-  "home_name": "Manchester United",
-  "away_name": "Sunderland",
-  "books": 43,
-  "avg_odds": {
-   "H": 1.54,
-   "D": 4.29,
-   "A": 5.73
-  },
-  "best_odds": {
-   "H": 1.62,
-   "D": 4.53,
-   "A": 6.4
-  },
-  "implied": {
-   "H": 0.6138,
-   "D": 0.2207,
-   "A": 0.1655
-  },
-  "drift": {
-   "H": -0.0001,
-   "D": 0.0,
-   "A": 0.0001
-  }
- },
- {
-  "event_id": "7173e037440dfe4d2677523af25d7a9c",
-  "commence_time": "2026-12-30T19:30:00Z",
-  "home": "Newcastle",
-  "away": "Nott'm Forest",
-  "home_name": "Newcastle United",
-  "away_name": "Nottingham Forest",
-  "books": 42,
-  "avg_odds": {
-   "H": 1.99,
-   "D": 3.56,
-   "A": 3.69
-  },
-  "best_odds": {
-   "H": 2.08,
-   "D": 3.78,
-   "A": 3.95
-  },
-  "implied": {
-   "H": 0.4769,
-   "D": 0.266,
-   "A": 0.2572
-  },
-  "drift": {
-   "H": 0.0001,
-   "D": 0.0,
-   "A": 0.0
-  }
- },
- {
-  "event_id": "3a22512dccf13c475e6592e80fc898e3",
-  "commence_time": "2026-12-30T20:15:00Z",
-  "home": "Aston Villa",
-  "away": "Liverpool",
-  "home_name": "Aston Villa",
-  "away_name": "Liverpool",
-  "books": 43,
-  "avg_odds": {
-   "H": 2.49,
-   "D": 3.81,
-   "A": 2.56
-  },
-  "best_odds": {
-   "H": 2.6,
-   "D": 4.06,
-   "A": 2.72
-  },
-  "implied": {
-   "H": 0.3812,
-   "D": 0.2491,
-   "A": 0.3698
-  },
-  "drift": {
-   "H": -0.0001,
-   "D": 0.0001,
-   "A": 0.0001
-  }
- },
- {
-  "event_id": "9c2249676e25040a6e28e430b8067ed3",
-  "commence_time": "2026-12-30T20:15:00Z",
-  "home": "Ipswich",
-  "away": "Chelsea",
-  "home_name": "Ipswich Town",
-  "away_name": "Chelsea",
-  "books": 43,
-  "avg_odds": {
-   "H": 4.97,
-   "D": 3.93,
-   "A": 1.67
-  },
-  "best_odds": {
-   "H": 5.4,
-   "D": 4.21,
-   "A": 1.73
-  },
-  "implied": {
-   "H": 0.1909,
-   "D": 0.2411,
-   "A": 0.568
-  },
-  "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
-  }
- },
- {
   "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
   "commence_time": "2027-01-01T20:00:00Z",
   "home": "Leeds",
   "away": "Everton",
   "home_name": "Leeds United",
   "away_name": "Everton",
-  "books": 43,
+  "books": 42,
   "avg_odds": {
-   "H": 1.78,
-   "D": 3.6,
-   "A": 4.54
+   "H": 1.79,
+   "D": 3.57,
+   "A": 4.56
   },
   "best_odds": {
-   "H": 1.86,
+   "H": 1.85,
    "D": 3.78,
-   "A": 5.0
+   "A": 5.1
   },
   "implied": {
-   "H": 0.5302,
-   "D": 0.2621,
-   "A": 0.2077
+   "H": 0.5284,
+   "D": 0.2647,
+   "A": 0.207
   },
   "drift": {
-   "H": -0.0001,
-   "D": 0.0,
-   "A": 0.0
+   "H": -0.0018,
+   "D": 0.0026,
+   "A": -0.0007
   }
  },
  {
@@ -240,24 +37,24 @@
   "away_name": "Manchester United",
   "books": 42,
   "avg_odds": {
-   "H": 1.67,
-   "D": 4.18,
-   "A": 4.46
+   "H": 1.77,
+   "D": 4.04,
+   "A": 3.97
   },
   "best_odds": {
-   "H": 1.74,
-   "D": 4.42,
-   "A": 4.8
+   "H": 1.86,
+   "D": 4.3,
+   "A": 4.32
   },
   "implied": {
-   "H": 0.564,
-   "D": 0.225,
-   "A": 0.2111
+   "H": 0.5304,
+   "D": 0.2327,
+   "A": 0.2369
   },
   "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
+   "H": -0.0336,
+   "D": 0.0077,
+   "A": 0.0258
   }
  },
  {
@@ -267,26 +64,26 @@
   "away": "Ipswich",
   "home_name": "Arsenal",
   "away_name": "Ipswich Town",
-  "books": 41,
+  "books": 42,
   "avg_odds": {
-   "H": 1.18,
-   "D": 7.23,
-   "A": 13.3
+   "H": 1.17,
+   "D": 7.41,
+   "A": 14.18
   },
   "best_odds": {
-   "H": 1.22,
-   "D": 8.2,
-   "A": 16.0
+   "H": 1.21,
+   "D": 8.6,
+   "A": 18.5
   },
   "implied": {
-   "H": 0.7984,
-   "D": 0.1306,
-   "A": 0.071
+   "H": 0.8057,
+   "D": 0.1276,
+   "A": 0.0667
   },
   "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
+   "H": 0.0073,
+   "D": -0.003,
+   "A": -0.0043
   }
  },
  {
@@ -296,26 +93,26 @@
   "away": "Crystal Palace",
   "home_name": "Brentford",
   "away_name": "Crystal Palace",
-  "books": 41,
+  "books": 42,
   "avg_odds": {
-   "H": 1.63,
-   "D": 4.18,
-   "A": 4.82
+   "H": 1.6,
+   "D": 4.23,
+   "A": 5.0
   },
   "best_odds": {
-   "H": 1.71,
-   "D": 4.4,
-   "A": 5.4
+   "H": 1.7,
+   "D": 4.45,
+   "A": 5.5
   },
   "implied": {
-   "H": 0.5791,
-   "D": 0.2254,
-   "A": 0.1955
+   "H": 0.5881,
+   "D": 0.2231,
+   "A": 0.1887
   },
   "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
+   "H": 0.009,
+   "D": -0.0023,
+   "A": -0.0068
   }
  },
  {
@@ -325,26 +122,26 @@
   "away": "Coventry",
   "home_name": "Liverpool",
   "away_name": "Coventry City",
-  "books": 41,
+  "books": 42,
   "avg_odds": {
-   "H": 1.25,
-   "D": 6.49,
-   "A": 9.45
+   "H": 1.24,
+   "D": 6.55,
+   "A": 9.85
   },
   "best_odds": {
    "H": 1.3,
    "D": 7.4,
-   "A": 11.0
+   "A": 12.0
   },
   "implied": {
-   "H": 0.7552,
-   "D": 0.1451,
-   "A": 0.0997
+   "H": 0.7601,
+   "D": 0.1441,
+   "A": 0.0958
   },
   "drift": {
-   "H": 0.0002,
-   "D": -0.0003,
-   "A": 0.0
+   "H": 0.0049,
+   "D": -0.001,
+   "A": -0.0039
   }
  },
  {
@@ -354,26 +151,26 @@
   "away": "Fulham",
   "home_name": "Nottingham Forest",
   "away_name": "Fulham",
-  "books": 41,
+  "books": 42,
   "avg_odds": {
-   "H": 1.9,
-   "D": 3.46,
-   "A": 4.04
+   "H": 1.89,
+   "D": 3.48,
+   "A": 4.13
   },
   "best_odds": {
    "H": 1.99,
    "D": 3.73,
-   "A": 4.4
+   "A": 4.5
   },
   "implied": {
-   "H": 0.4944,
-   "D": 0.2722,
-   "A": 0.2334
+   "H": 0.5003,
+   "D": 0.2714,
+   "A": 0.2283
   },
   "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
+   "H": 0.0059,
+   "D": -0.0008,
+   "A": -0.0051
   }
  },
  {
@@ -383,26 +180,26 @@
   "away": "Hull",
   "home_name": "Sunderland",
   "away_name": "Hull City",
-  "books": 41,
+  "books": 42,
   "avg_odds": {
    "H": 1.99,
    "D": 3.32,
-   "A": 3.85
+   "A": 3.9
   },
   "best_odds": {
    "H": 2.12,
    "D": 3.5,
-   "A": 4.2
+   "A": 4.3
   },
   "implied": {
-   "H": 0.472,
-   "D": 0.2835,
-   "A": 0.2446
+   "H": 0.4742,
+   "D": 0.2841,
+   "A": 0.2417
   },
   "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
+   "H": 0.0022,
+   "D": 0.0006,
+   "A": -0.0029
   }
  },
  {
@@ -412,26 +209,26 @@
   "away": "Aston Villa",
   "home_name": "Bournemouth",
   "away_name": "Aston Villa",
-  "books": 41,
+  "books": 42,
   "avg_odds": {
-   "H": 2.2,
-   "D": 3.62,
-   "A": 3.0
+   "H": 2.28,
+   "D": 3.6,
+   "A": 2.88
   },
   "best_odds": {
-   "H": 2.35,
-   "D": 3.85,
-   "A": 3.17
+   "H": 2.42,
+   "D": 3.78,
+   "A": 3.08
   },
   "implied": {
-   "H": 0.4273,
-   "D": 0.2598,
-   "A": 0.3129
+   "H": 0.4124,
+   "D": 0.2613,
+   "A": 0.3263
   },
   "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
+   "H": -0.0149,
+   "D": 0.0015,
+   "A": 0.0134
   }
  },
  {
@@ -441,26 +238,26 @@
   "away": "Newcastle",
   "home_name": "Chelsea",
   "away_name": "Newcastle United",
-  "books": 41,
+  "books": 42,
   "avg_odds": {
-   "H": 1.82,
-   "D": 3.89,
-   "A": 3.84
+   "H": 1.77,
+   "D": 4.01,
+   "A": 4.04
   },
   "best_odds": {
-   "H": 1.92,
-   "D": 4.1,
-   "A": 4.1
+   "H": 1.85,
+   "D": 4.3,
+   "A": 4.3
   },
   "implied": {
-   "H": 0.515,
-   "D": 0.241,
-   "A": 0.244
+   "H": 0.5326,
+   "D": 0.2347,
+   "A": 0.2328
   },
   "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
+   "H": 0.0176,
+   "D": -0.0063,
+   "A": -0.0112
   }
  },
  {
@@ -472,9 +269,9 @@
   "away_name": "Tottenham Hotspur",
   "books": 42,
   "avg_odds": {
-   "H": 1.67,
-   "D": 4.17,
-   "A": 4.48
+   "H": 1.66,
+   "D": 4.18,
+   "A": 4.56
   },
   "best_odds": {
    "H": 1.73,
@@ -482,14 +279,239 @@
    "A": 4.9
   },
   "implied": {
-   "H": 0.5641,
-   "D": 0.2258,
-   "A": 0.2101
+   "H": 0.5683,
+   "D": 0.2254,
+   "A": 0.2063
   },
   "drift": {
-   "H": 0.0,
-   "D": 0.0,
-   "A": 0.0
+   "H": 0.0042,
+   "D": -0.0004,
+   "A": -0.0038
   }
+ },
+ {
+  "event_id": "c2b760b9a197194db1ae104034a63e8f",
+  "commence_time": "2027-01-05T19:30:00Z",
+  "home": "Arsenal",
+  "away": "Brentford",
+  "home_name": "Arsenal",
+  "away_name": "Brentford",
+  "books": 24,
+  "avg_odds": {
+   "H": 1.5,
+   "D": 4.45,
+   "A": 5.5
+  },
+  "best_odds": {
+   "H": 1.55,
+   "D": 4.78,
+   "A": 6.21
+  },
+  "implied": {
+   "H": 0.6212,
+   "D": 0.2095,
+   "A": 0.1693
+  },
+  "drift": null
+ },
+ {
+  "event_id": "288275191e73a3da4fd9b53a3f0275d8",
+  "commence_time": "2027-01-05T19:30:00Z",
+  "home": "Everton",
+  "away": "Aston Villa",
+  "home_name": "Everton",
+  "away_name": "Aston Villa",
+  "books": 24,
+  "avg_odds": {
+   "H": 2.74,
+   "D": 3.46,
+   "A": 2.38
+  },
+  "best_odds": {
+   "H": 2.9,
+   "D": 3.68,
+   "A": 2.51
+  },
+  "implied": {
+   "H": 0.34,
+   "D": 0.2693,
+   "A": 0.3907
+  },
+  "drift": null
+ },
+ {
+  "event_id": "5c4b83fbb411571b645096c98ebeffb2",
+  "commence_time": "2027-01-05T19:30:00Z",
+  "home": "Brighton",
+  "away": "Bournemouth",
+  "home_name": "Brighton and Hove Albion",
+  "away_name": "Bournemouth",
+  "books": 24,
+  "avg_odds": {
+   "H": 1.67,
+   "D": 3.99,
+   "A": 4.15
+  },
+  "best_odds": {
+   "H": 1.76,
+   "D": 4.31,
+   "A": 4.62
+  },
+  "implied": {
+   "H": 0.5497,
+   "D": 0.2296,
+   "A": 0.2207
+  },
+  "drift": null
+ },
+ {
+  "event_id": "75c97460d6ed0fafc38f640b2cee35ff",
+  "commence_time": "2027-01-05T19:30:00Z",
+  "home": "Nott'm Forest",
+  "away": "Hull",
+  "home_name": "Nottingham Forest",
+  "away_name": "Hull City",
+  "books": 24,
+  "avg_odds": {
+   "H": 1.63,
+   "D": 3.85,
+   "A": 4.99
+  },
+  "best_odds": {
+   "H": 1.7,
+   "D": 4.16,
+   "A": 5.5
+  },
+  "implied": {
+   "H": 0.5718,
+   "D": 0.2417,
+   "A": 0.1865
+  },
+  "drift": null
+ },
+ {
+  "event_id": "33c6284a1177c7cbc60698777868259e",
+  "commence_time": "2027-01-05T20:15:00Z",
+  "home": "Sunderland",
+  "away": "Liverpool",
+  "home_name": "Sunderland",
+  "away_name": "Liverpool",
+  "books": 24,
+  "avg_odds": {
+   "H": 4.51,
+   "D": 3.92,
+   "A": 1.67
+  },
+  "best_odds": {
+   "H": 4.9,
+   "D": 4.26,
+   "A": 1.74
+  },
+  "implied": {
+   "H": 0.2062,
+   "D": 0.2376,
+   "A": 0.5562
+  },
+  "drift": null
+ },
+ {
+  "event_id": "30d689f0caf857d602baf1e665ce1163",
+  "commence_time": "2027-01-06T19:30:00Z",
+  "home": "Crystal Palace",
+  "away": "Chelsea",
+  "home_name": "Crystal Palace",
+  "away_name": "Chelsea",
+  "books": 23,
+  "avg_odds": {
+   "H": 3.73,
+   "D": 3.71,
+   "A": 1.85
+  },
+  "best_odds": {
+   "H": 4.0,
+   "D": 3.96,
+   "A": 1.95
+  },
+  "implied": {
+   "H": 0.2487,
+   "D": 0.2503,
+   "A": 0.501
+  },
+  "drift": null
+ },
+ {
+  "event_id": "b26692ad46335f7642e4b2f472207ab9",
+  "commence_time": "2027-01-06T19:30:00Z",
+  "home": "Ipswich",
+  "away": "Coventry",
+  "home_name": "Ipswich Town",
+  "away_name": "Coventry City",
+  "books": 23,
+  "avg_odds": {
+   "H": 2.1,
+   "D": 3.5,
+   "A": 3.18
+  },
+  "best_odds": {
+   "H": 2.21,
+   "D": 3.73,
+   "A": 3.39
+  },
+  "implied": {
+   "H": 0.4427,
+   "D": 0.2655,
+   "A": 0.2918
+  },
+  "drift": null
+ },
+ {
+  "event_id": "5ea1a696daf105b2a55068a330054ce8",
+  "commence_time": "2027-01-06T19:30:00Z",
+  "home": "Fulham",
+  "away": "Tottenham",
+  "home_name": "Fulham",
+  "away_name": "Tottenham Hotspur",
+  "books": 22,
+  "avg_odds": {
+   "H": 3.3,
+   "D": 3.53,
+   "A": 2.04
+  },
+  "best_odds": {
+   "H": 3.52,
+   "D": 3.8,
+   "A": 2.14
+  },
+  "implied": {
+   "H": 0.2815,
+   "D": 0.2626,
+   "A": 0.4559
+  },
+  "drift": null
+ },
+ {
+  "event_id": "81ef702a63079e4c43f7d5946bc4efb7",
+  "commence_time": "2027-01-06T20:15:00Z",
+  "home": "Leeds",
+  "away": "Man City",
+  "home_name": "Leeds United",
+  "away_name": "Manchester City",
+  "books": 23,
+  "avg_odds": {
+   "H": 2.95,
+   "D": 3.54,
+   "A": 2.18
+  },
+  "best_odds": {
+   "H": 3.14,
+   "D": 3.78,
+   "A": 2.31
+  },
+  "implied": {
+   "H": 0.3139,
+   "D": 0.2615,
+   "A": 0.4246
+  },
+  "drift": null
  }
 ]

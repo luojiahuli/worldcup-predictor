@@ -359,10 +359,10 @@ def fetch_player_leaders():
 
 # 重点比赛复盘（每期可选一场已完赛比赛，用 ESPN 赛后数据拆解）
 FEATURED_REVIEW = {
-    "event_id": "401879192",
-    "date": "2026-12-29",
-    "home": "Everton",
-    "away": "Man City",
+    "event_id": "401879194",
+    "date": "2026-12-30",
+    "home": "Aston Villa",
+    "away": "Liverpool",
 }
 
 
